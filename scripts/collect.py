@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Collect Apple refurbished / open-box products from Apple TW, PChome 24h, and Yahoo Shopping."""
+"""Collect Apple refurbished / open-box products from Apple TW, PChome 24h, and friDay Shopping."""
 
 from __future__ import annotations
 
+import base64
 import json
 import re
 import urllib.error
@@ -23,7 +24,7 @@ USER_AGENT = (
 SOURCE_LABELS = {
     "apple_tw": "Apple 台灣官網",
     "pchome": "PChome 24h",
-    "yahoo": "Yahoo 購物中心",
+    "friday": "friDay 購物",
 }
 
 CATEGORY_LABELS = {
@@ -41,28 +42,23 @@ DEFAULT_APPLE_CATEGORIES = ["mac", "ipad", "appletv", "homepod", "accessories"]
 TZ_TAIPEI = timezone(timedelta(hours=8))
 
 REFURB_KEYWORDS = ("福利品", "整修品", "整新品", "展示機", "拆封")
-EXCLUDE_KEYWORDS = (
-    "保護殼",
-    "手機殼",
-    "防摔殼",
-    "保護貼",
-    "玻璃貼",
-    "螢幕貼",
-    "鏡頭貼",
+STRICT_EXCLUDE_KEYWORDS = (
+    "適用",
+    "副廠",
+    "收納包",
+    "支架",
+    "貼膜",
     "充電線",
     "傳輸線",
     "轉接頭",
     "轉接線",
     "行動電源",
     "錶帶",
-    "適用",
-    "副廠",
-    "收納包",
-    "支架",
-    "貼膜",
+    "防摔殼",
+    "手機殼",
+    "保護殼",
 )
-APPLE_PRODUCT_KEYWORDS = (
-    "apple",
+APPLE_DEVICE_KEYWORDS = (
     "iphone",
     "ipad",
     "macbook",
@@ -97,6 +93,16 @@ def fetch_text(url: str) -> str | None:
         raise
 
 
+def post_json(url: str, payload: dict[str, Any], headers: dict[str, str]) -> Any:
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json", **headers},
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8", errors="ignore"))
+
+
 def clean_text(text: str) -> str:
     return re.sub(r"\s+", " ", text.replace("\u00a0", " ")).strip()
 
@@ -124,7 +130,6 @@ def infer_specs_from_title(title: str) -> dict[str, str]:
     specs: dict[str, str] = {}
     t = title
 
-    # Model
     for pattern, label in [
         (r"MacBook\s*Pro", "MacBook Pro"),
         (r"MacBook\s*Air", "MacBook Air"),
@@ -145,7 +150,6 @@ def infer_specs_from_title(title: str) -> dict[str, str]:
             specs["model"] = label or clean_text(m.group(0))
             break
 
-    # Capacity (e.g. 256GB, 512G, 1TB)
     m_cap = re.search(r"\b(64|128|256|512)\s*GB?\b|\b(1|2|4|8)\s*TB?\b", t, re.I)
     if m_cap:
         cap = m_cap.group(0).upper().replace(" ", "")
@@ -155,7 +159,6 @@ def infer_specs_from_title(title: str) -> dict[str, str]:
             cap += "B"
         specs["capacity"] = cap
 
-    # Screen size
     m_scr = re.search(r"(\d+(?:\.\d+)?)\s*吋", t)
     if m_scr:
         specs["screen_size"] = f"{m_scr.group(1)} 吋"
@@ -163,16 +166,15 @@ def infer_specs_from_title(title: str) -> dict[str, str]:
     return specs
 
 
-def is_valid_third_party_apple_refurb(title: str, brand: str = "") -> bool:
+def is_valid_third_party_apple_refurb(title: str) -> bool:
     t = title.lower()
-    b = brand.lower()
     if not any(k in t for k in REFURB_KEYWORDS):
         return False
-    if any(k in t for k in EXCLUDE_KEYWORDS):
+    if not any(k in t for k in APPLE_DEVICE_KEYWORDS):
         return False
-    if b and b != "apple" and "apple" not in t and not any(k in t for k in APPLE_PRODUCT_KEYWORDS):
-        return False
-    if not any(k in t for k in APPLE_PRODUCT_KEYWORDS):
+    # Strip gift/bonus suffix like "贈玻璃貼+保護套" before checking accessory exclusions
+    core_title = re.split(r"[贈送+＋(（]", t, maxsplit=1)[0]
+    if any(k in core_title for k in STRICT_EXCLUDE_KEYWORDS):
         return False
     return True
 
@@ -337,71 +339,98 @@ def collect_pchome() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
-# Source 3: Yahoo 奇摩購物中心
+# Source 3: friDay 購物
 # ---------------------------------------------------------------------------
-def collect_yahoo() -> list[dict[str, Any]]:
+def collect_friday() -> list[dict[str, Any]]:
     queries = ["Apple 福利品", "iPhone 福利品", "MacBook 福利品", "iPad 福利品"]
-    items: list[dict[str, Any]] = []
-    seen: set[str] = set()
+    friday_headers = {
+        "Origin": "https://shopping.friday.tw",
+        "Referer": "https://shopping.friday.tw/",
+        "User-Agent": USER_AGENT,
+    }
+    candidate_pids: list[int] = []
+    seen_pids: set[int] = set()
 
-    for q in queries:
-        url = f"https://tw.buy.yahoo.com/search/product?p={urllib.parse.quote(q)}"
+    for kw in queries:
+        kws64 = base64.b64encode(kw.encode("utf-8")).decode("ascii")
+        payload = {
+            "target_value": "0",
+            "kws": kw,
+            "kws64": kws64,
+            "page": 1,
+            "size": 40,
+            "limit_cnts": 100,
+            "remote": "w",
+        }
         try:
-            html = fetch_text(url)
-            if not html:
-                continue
+            res = post_json(
+                "https://aisearch-web.shopping.friday.tw/aisearch",
+                payload,
+                friday_headers,
+            )
+            results = (res[0] or {}).get("results") or []
+            for r in results:
+                pid = r.get("pid")
+                if isinstance(pid, int) and pid not in seen_pids:
+                    seen_pids.add(pid)
+                    candidate_pids.append(pid)
         except Exception:
             continue
 
-        for m in re.finditer(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", html, re.S):
-            try:
-                parsed = json.loads(m.group(1))
-            except Exception:
+    items: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+
+    for i in range(0, len(candidate_pids), 40):
+        batch = candidate_pids[i : i + 40]
+        try:
+            res = post_json(
+                "https://frontend-gateway.shopping.friday.tw/frontendapi/product/v3/productinfo",
+                {"param": {"productIdList": batch, "type": 2, "isPrimary": True}},
+                friday_headers,
+            )
+            prods = res.get("resultData") or []
+        except Exception:
+            continue
+
+        for prod in prods:
+            if not prod.get("qtyava") or prod.get("isNotSingleSale"):
                 continue
-            blocks = parsed if isinstance(parsed, list) else [parsed]
-            for block in blocks:
-                if not isinstance(block, dict) or block.get("@type") != "ItemList":
-                    continue
-                for elem in block.get("itemListElement") or []:
-                    prod = elem.get("item") or {}
-                    sku = str(prod.get("sku") or "")
-                    title = clean_text(prod.get("name", ""))
-                    brand = (prod.get("brand") or {}).get("name", "")
-                    if not sku or sku in seen:
-                        continue
-                    if not is_valid_third_party_apple_refurb(title, brand):
-                        continue
-                    seen.add(sku)
+            pid_num = prod.get("nPid")
+            page_id = prod.get("pageId") or str(pid_num)
+            if not pid_num or page_id in seen_ids:
+                continue
+            title = clean_text(prod.get("name", ""))
+            if not is_valid_third_party_apple_refurb(title):
+                continue
 
-                    offers = prod.get("offers") or {}
-                    try:
-                        price_val = int(round(float(offers.get("price", 0))))
-                    except (TypeError, ValueError):
-                        price_val = 0
-                    if price_val <= 0:
-                        continue
+            price_raw = prod.get("bestDiscountPrice") or prod.get("memberPrice") or 0
+            try:
+                price_val = int(round(float(price_raw)))
+            except (TypeError, ValueError):
+                price_val = 0
+            if price_val <= 0:
+                continue
 
-                    imgs = prod.get("image") or []
-                    img = imgs[0] if isinstance(imgs, list) and imgs else (imgs if isinstance(imgs, str) else "")
-                    cat = infer_category(title)
+            seen_ids.add(page_id)
+            cat = infer_category(title)
 
-                    items.append(
-                        {
-                            "id": f"yahoo:{sku}",
-                            "part_number": sku,
-                            "source": "yahoo",
-                            "source_label": SOURCE_LABELS["yahoo"],
-                            "title": title,
-                            "category": cat,
-                            "category_label": CATEGORY_LABELS.get(cat, "配件"),
-                            "price": price_val,
-                            "price_formatted": f"NT${price_val:,}",
-                            "url": offers.get("url") or url,
-                            "image": img,
-                            "specs": infer_specs_from_title(title),
-                            "badge": "賣場福利品",
-                        }
-                    )
+            items.append(
+                {
+                    "id": f"friday:{page_id}",
+                    "part_number": page_id,
+                    "source": "friday",
+                    "source_label": SOURCE_LABELS["friday"],
+                    "title": title,
+                    "category": cat,
+                    "category_label": CATEGORY_LABELS.get(cat, "配件"),
+                    "price": price_val,
+                    "price_formatted": f"NT${price_val:,}",
+                    "url": f"https://shopping.friday.tw/ec2/product?pid={pid_num}",
+                    "image": prod.get("images") or "",
+                    "specs": infer_specs_from_title(title),
+                    "badge": "賣場福利品",
+                }
+            )
     return items
 
 
@@ -428,11 +457,11 @@ def collect() -> dict[str, Any]:
             prev_data = json.loads(out_file.read_text(encoding="utf-8"))
             for item in prev_data.get("items", []):
                 key = item.get("id") or item.get("part_number")
-                if key:
+                if key and item.get("source") in SOURCE_LABELS:
                     previous_items[key] = item
             for item in prev_data.get("recently_sold_out", []):
                 key = item.get("id") or item.get("part_number")
-                if key:
+                if key and item.get("source") in SOURCE_LABELS:
                     previous_sold_out[key] = item
             previous_history = prev_data.get("history", [])
         except Exception:
@@ -444,7 +473,7 @@ def collect() -> dict[str, Any]:
     for src_id, fn in [
         ("apple_tw", collect_apple_tw),
         ("pchome", collect_pchome),
-        ("yahoo", collect_yahoo),
+        ("friday", collect_friday),
     ]:
         try:
             fetched = fn()
@@ -482,7 +511,6 @@ def collect() -> dict[str, Any]:
         enriched["price_history"] = price_history[-20:]
         current_items.append(enriched)
 
-    # Track recently sold out items (within 14 days)
     cutoff = now - timedelta(days=14)
     recently_sold_out: list[dict[str, Any]] = []
     for key, item in {**previous_sold_out, **previous_items}.items():

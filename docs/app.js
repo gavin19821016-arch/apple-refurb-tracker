@@ -260,7 +260,7 @@
           <article class="product-card">
             <div>
               <div class="card-top">
-                <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <div class="badge-group">
                   <span class="badge-src ${srcClass}">${escapeHtml(item.source_label || "Apple 台灣官網")}</span>
                   <span class="badge-cat">${escapeHtml(item.category_label)}</span>
                 </div>

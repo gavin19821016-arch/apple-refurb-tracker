@@ -22,27 +22,27 @@
     {
       "id": "mac",
       "label": "Mac",
-      "count": 56
+      "count": 55
     },
     {
       "id": "ipad",
       "label": "iPad",
-      "count": 46
+      "count": 31
     },
     {
       "id": "iphone",
       "label": "iPhone",
-      "count": 60
+      "count": 81
     },
     {
       "id": "watch",
       "label": "Apple Watch",
-      "count": 0
+      "count": 2
     },
     {
       "id": "audio",
       "label": "AirPods / HomePod",
-      "count": 0
+      "count": 2
     },
     {
       "id": "appletv",
@@ -3501,215 +3501,20 @@
       ]
     },
     {
-      "id": "yahoo:12335102",
-      "part_number": "12335102",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone 17 Pro Max 1TB 6.9吋 智慧型手機",
+      "id": "friday:Q100665391",
+      "part_number": "Q100665391",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】APPLE iPhone 16 128G 6.1吋 智慧型手機 台灣公司貨 5G上網 eSIM",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 54680,
-      "price_formatted": "NT$54,680",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone-17-Pro-Max-1TB-6-9吋-智慧型手機-12335102.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/3858C2C57D-SP-23750964.jpg",
+      "price": 19080,
+      "price_formatted": "NT$19,080",
+      "url": "https://shopping.friday.tw/ec2/product?pid=100665391",
+      "image": "https://pic.shopping.friday.tw/images/product/479/14377390/261210200508/14377390_4.webp",
       "specs": {
-        "model": "iPhone 17 Pro Max",
-        "capacity": "1TB",
-        "screen_size": "6.9 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 54680
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12329035",
-      "part_number": "12329035",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone17 Pro Max 512G 6.9吋 智慧型手機",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 48000,
-      "price_formatted": "NT$48,000",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone17-Pro-Max-512G-6-9吋-智慧型手機-12329035.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/3858C2C57D-SP-23719487.jpg",
-      "specs": {
-        "model": "iPhone17 Pro Max",
-        "capacity": "512GB",
-        "screen_size": "6.9 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 48000
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12328331",
-      "part_number": "12328331",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone17 Pro Max 256G 6.9吋 智慧型手機",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 42900,
-      "price_formatted": "NT$42,900",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone17-Pro-Max-256G-6-9吋-智慧型手機-12328331.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/F3072B8C94-SP-23711480.jpg",
-      "specs": {
-        "model": "iPhone17 Pro Max",
-        "capacity": "256GB",
-        "screen_size": "6.9 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 42900
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12328333",
-      "part_number": "12328333",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone17 Pro 256G 6.3吋 智慧型手機",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 37500,
-      "price_formatted": "NT$37,500",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone17-Pro-256G-6-3吋-智慧型手機-12328333.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/3858C2C57D-SP-23711419.jpg",
-      "specs": {
-        "model": "iPhone17 Pro",
-        "capacity": "256GB",
-        "screen_size": "6.3 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 37500
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12328332",
-      "part_number": "12328332",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone17 Pro 512G 6.3吋 智慧型手機",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 45300,
-      "price_formatted": "NT$45,300",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone17-Pro-512G-6-3吋-智慧型手機-12328332.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/3858C2C57D-SP-23711438.jpg",
-      "specs": {
-        "model": "iPhone17 Pro",
-        "capacity": "512GB",
-        "screen_size": "6.3 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 45300
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12228597",
-      "part_number": "12228597",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【Apple 蘋果】A+級福利品 iPhone SE2 256GB 4.7吋智慧型手機(保證全機原廠零件+全方位保固升級12個月)",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 9472,
-      "price_formatted": "NT$9,472",
-      "url": "https://tw.buy.yahoo.com/gdsale/Apple-蘋果-A-級福利品-iPhone-SE2-256GB-4-7吋智慧型手機-保證全機原廠零-12228597.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/8DBAB6009C-SP-23309171.jpg",
-      "specs": {
-        "capacity": "256GB",
-        "screen_size": "4.7 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 9472
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12333688",
-      "part_number": "12333688",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone 15 Pro Max 256G 6.7吋 智慧型手機",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 26300,
-      "price_formatted": "NT$26,300",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone-15-Pro-Max-256G-6-7吋-智慧型手機-12333688.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/FEBBCEB445-SP-23743327.jpg",
-      "specs": {
-        "model": "iPhone 15 Pro Max",
-        "capacity": "256GB",
-        "screen_size": "6.7 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:24:34+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 26300
-        }
-      ]
-    },
-    {
-      "id": "yahoo:12333687",
-      "part_number": "12333687",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone 15 Pro 256G 6.1吋 智慧型手機",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 22800,
-      "price_formatted": "NT$22,800",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone-15-Pro-256G-6-1吋-智慧型手機-12333687.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/2A498EE669-SP-23743121.jpg",
-      "specs": {
-        "model": "iPhone 15 Pro",
-        "capacity": "256GB",
+        "model": "iPhone 16",
+        "capacity": "128GB",
         "screen_size": "6.1 吋"
       },
       "badge": "賣場福利品",
@@ -3718,23 +3523,317 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 22800
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 19080
         }
       ]
     },
     {
-      "id": "yahoo:12329189",
-      "part_number": "12329189",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone 15 Pro 128G 6.1吋 智慧型手機",
+      "id": "friday:Q100700145",
+      "part_number": "Q100700145",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple Watch Series 11 GPS 46mm S11 鋁金屬+太空灰黑運動錶帶M/L 贈充電座 福利品",
+      "category": "watch",
+      "category_label": "Apple Watch",
+      "price": 8990,
+      "price_formatted": "NT$8,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=100700145",
+      "image": "https://pic.shopping.friday.tw/images/product/3356/100700145/261210155724/100700145_0.webp",
+      "specs": {
+        "model": "Apple Watch Series 11"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 8990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q50181271",
+      "part_number": "Q50181271",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A+級福利品】 Apple iPhone 15 128G 贈玻璃貼+保護套(近新/電健80以上)",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 20500,
-      "price_formatted": "NT$20,500",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone-15-Pro-128G-6-1吋-智慧型手機-12329189.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/7494B1F9EB-SP-23721620.jpg",
+      "price": 15990,
+      "price_formatted": "NT$15,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=50181271",
+      "image": "https://pic.shopping.friday.tw/images/product/323/9709220/145937/9709220_0.webp",
+      "specs": {
+        "model": "iPhone 15",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 15990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q51812277",
+      "part_number": "Q51812277",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A+級福利品】 Apple iPhone 11 PRO 256G 贈玻璃貼+保護套(近新/電健70~79)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 6590,
+      "price_formatted": "NT$6,590",
+      "url": "https://shopping.friday.tw/ec2/product?pid=51812277",
+      "image": "https://pic.shopping.friday.tw/images/product/330/9902000/162739/9902000_0.webp",
+      "specs": {
+        "model": "iPhone 11 PRO",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 6590
+        }
+      ]
+    },
+    {
+      "id": "friday:Q52872096",
+      "part_number": "Q52872096",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】原廠盒裝九成五新_iPhone Air 1TB 藍5G_MG304ZP/A",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 37500,
+      "price_formatted": "NT$37,500",
+      "url": "https://shopping.friday.tw/ec2/product?pid=52872096",
+      "image": "https://pic.shopping.friday.tw/images/product/1762/52872096/52872096_0.webp",
+      "specs": {
+        "capacity": "1TB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 37500
+        }
+      ]
+    },
+    {
+      "id": "friday:Q52906469",
+      "part_number": "Q52906469",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro 256G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 22705,
+      "price_formatted": "NT$22,705",
+      "url": "https://shopping.friday.tw/ec2/product?pid=52906469",
+      "image": "https://pic.shopping.friday.tw/images/product/340/10211972/145528/10211972_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 22705
+        }
+      ]
+    },
+    {
+      "id": "friday:Q52906480",
+      "part_number": "Q52906480",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro 512G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27555,
+      "price_formatted": "NT$27,555",
+      "url": "https://shopping.friday.tw/ec2/product?pid=52906480",
+      "image": "https://pic.shopping.friday.tw/images/product/340/10211978/145424/10211978_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 27555
+        }
+      ]
+    },
+    {
+      "id": "friday:Q52926488",
+      "part_number": "Q52926488",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "福利品 Apple AirPods 4 一般版 藍芽耳機",
+      "category": "audio",
+      "category_label": "AirPods / HomePod",
+      "price": 2690,
+      "price_formatted": "NT$2,690",
+      "url": "https://shopping.friday.tw/ec2/product?pid=52926488",
+      "image": "https://pic.shopping.friday.tw/images/product/1764/52926488/52926488_0.webp",
+      "specs": {
+        "model": "AirPods 4"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 2690
+        }
+      ]
+    },
+    {
+      "id": "friday:Q75724429",
+      "part_number": "Q75724429",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】蘋果 Apple iPhone 17 Pro Max 512G 6.9吋智慧型手機 (國際版)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 40255,
+      "price_formatted": "NT$40,255",
+      "url": "https://shopping.friday.tw/ec2/product?pid=75724429",
+      "image": "https://pic.shopping.friday.tw/images/product/2524/75724429/163631/75724429_0.webp",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "512GB",
+        "screen_size": "6.9 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 40255
+        }
+      ]
+    },
+    {
+      "id": "friday:Q77012098",
+      "part_number": "Q77012098",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 256G 贈迪士尼支架+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25906,
+      "price_formatted": "NT$25,906",
+      "url": "https://shopping.friday.tw/ec2/product?pid=77012098",
+      "image": "https://pic.shopping.friday.tw/images/product/429/12888690/165034/12888690_0.webp",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 25906
+        }
+      ]
+    },
+    {
+      "id": "friday:Q77558303",
+      "part_number": "Q77558303",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone Air 256G 贈好禮組 A級福利品 保固6個月",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27410,
+      "price_formatted": "NT$27,410",
+      "url": "https://shopping.friday.tw/ec2/product?pid=77558303",
+      "image": "https://pic.shopping.friday.tw/images/product/432/12960137/114326/12960137_0.webp",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 27410
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846556",
+      "part_number": "Q81846556",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 256G 贈迪士尼支架+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 26590,
+      "price_formatted": "NT$26,590",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846556",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222206/154837/13222206_0.webp",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-12T23:24:34+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 26590
+        }
+      ]
+    },
+    {
+      "id": "friday:Q82087260",
+      "part_number": "Q82087260",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】APPLE iPhone 17 Pro Max 256G 6.9吋智慧型手機(國際版)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 35200,
+      "price_formatted": "NT$35,200",
+      "url": "https://shopping.friday.tw/ec2/product?pid=82087260",
+      "image": "https://pic.shopping.friday.tw/images/product/441/13241001/102013/13241001_0.webp",
       "specs": {
         "model": "iPhone 15 Pro",
         "capacity": "128GB",
@@ -3774,23 +3873,131 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 35900
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 35200
         }
       ]
     },
     {
-      "id": "yahoo:12329025",
-      "part_number": "12329025",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone 16 Pro Max 256G 6.9吋 智慧型手機",
+      "id": "friday:Q86866937",
+      "part_number": "Q86866937",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 18 Pro 256G S級福利品 贈行動電源 + 好禮組",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 34000,
-      "price_formatted": "NT$34,000",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone-16-Pro-Max-256G-6-9吋-智慧型手機-12329025.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/7E18578675-SP-23720307.jpg",
+      "price": 40820,
+      "price_formatted": "NT$40,820",
+      "url": "https://shopping.friday.tw/ec2/product?pid=86866937",
+      "image": "https://pic.shopping.friday.tw/images/product/451/13550965/171453/13550965_0.webp",
+      "specs": {
+        "model": "iPhone 18 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 40820
+        }
+      ]
+    },
+    {
+      "id": "friday:Q87942920",
+      "part_number": "Q87942920",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A級福利品】Apple iPhone 16 256G 贈玻璃貼+保護套(8成新/電健80以上)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 21990,
+      "price_formatted": "NT$21,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=87942920",
+      "image": "https://pic.shopping.friday.tw/images/product/1765/52973409/191102/52973409_0.webp",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 21990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q88775089",
+      "part_number": "Q88775089",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A+級福利品】Apple iPhone 17 PRO MAX 256G 贈玻璃貼+保護套(近新/電健90以上)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 36990,
+      "price_formatted": "NT$36,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=88775089",
+      "image": "https://pic.shopping.friday.tw/images/product/455/13650534/261118132230/13650534_0.webp",
+      "specs": {
+        "model": "iPhone 17 PRO MAX",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 36990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q88775268",
+      "part_number": "Q88775268",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A+級福利品】Apple iPhone 16 PRO 128G 贈玻璃貼+保護套(近新/電健90以上)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 23990,
+      "price_formatted": "NT$23,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=88775268",
+      "image": "https://pic.shopping.friday.tw/images/product/455/13650586/261118132746/13650586_0.webp",
+      "specs": {
+        "model": "iPhone 16 PRO",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 23990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q90570322",
+      "part_number": "Q90570322",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】APPLE iPhone 16 Pro Max 256G 6.9吋 原廠盒裝 智慧型手機 台灣公司貨",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27580,
+      "price_formatted": "NT$27,580",
+      "url": "https://shopping.friday.tw/ec2/product?pid=90570322",
+      "image": "https://pic.shopping.friday.tw/images/product/458/13753004/261211160202/13753004_5.webp",
       "specs": {
         "model": "iPhone 16 Pro Max",
         "capacity": "256GB",
@@ -3802,27 +4009,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 34000
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 27580
         }
       ]
     },
     {
-      "id": "yahoo:12329024",
-      "part_number": "12329024",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone 16 Pro Max 512G 6.9吋 智慧型手機",
+      "id": "friday:Q9257659",
+      "part_number": "Q9257659",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 15 Pro 128G 贈行動電源+好禮組 保固6個月 福利品 福利機",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 37000,
-      "price_formatted": "NT$37,000",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone-16-Pro-Max-512G-6-9吋-智慧型手機-12329024.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/7E18578675-SP-23720436.jpg",
+      "price": 17176,
+      "price_formatted": "NT$17,176",
+      "url": "https://shopping.friday.tw/ec2/product?pid=9257659",
+      "image": "https://pic.shopping.friday.tw/images/product/327/9822901/175825/9822901_0.webp",
       "specs": {
-        "model": "iPhone 16 Pro Max",
-        "capacity": "512GB",
-        "screen_size": "6.9 吋"
+        "model": "iPhone 15 Pro",
+        "capacity": "128GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -3830,27 +4036,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 37000
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 17176
         }
       ]
     },
     {
-      "id": "yahoo:12329031",
-      "part_number": "12329031",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone16 Pro 256G 6.3吋 智慧型手機",
+      "id": "friday:Q94637382",
+      "part_number": "Q94637382",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A級福利品】Apple iPhone 16 PRO 512G 贈玻璃貼+保護套(近新/電健70~79)",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 29900,
-      "price_formatted": "NT$29,900",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone16-Pro-256G-6-3吋-智慧型手機-12329031.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/7E18578675-SP-23720065.jpg",
+      "price": 28990,
+      "price_formatted": "NT$28,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=94637382",
+      "image": "https://pic.shopping.friday.tw/images/product/1766/52983850/190734/52983850_0.webp",
       "specs": {
-        "model": "iPhone16 Pro",
-        "capacity": "256GB",
-        "screen_size": "6.3 吋"
+        "model": "iPhone 16 PRO",
+        "capacity": "512GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -3858,25 +4063,25 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 29900
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 28990
         }
       ]
     },
     {
-      "id": "yahoo:12329032",
-      "part_number": "12329032",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone16 Pro 128G 6.3吋 智慧型手機",
+      "id": "friday:Q94890259",
+      "part_number": "Q94890259",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】APPLE iPhone 16 Pro 128G 6.3吋 智慧型手機 台灣公司貨",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 27500,
-      "price_formatted": "NT$27,500",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPhone16-Pro-128G-6-3吋-智慧型手機-12329032.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/308FFD1DBB-SP-23719870.jpg",
+      "price": 20280,
+      "price_formatted": "NT$20,280",
+      "url": "https://shopping.friday.tw/ec2/product?pid=94890259",
+      "image": "https://pic.shopping.friday.tw/images/product/467/14011153/261103191551/14011153_0.webp",
       "specs": {
-        "model": "iPhone16 Pro",
+        "model": "iPhone 16 Pro",
         "capacity": "128GB",
         "screen_size": "6.3 吋"
       },
@@ -3886,17 +4091,17 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 27500
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 20280
         }
       ]
     },
     {
-      "id": "yahoo:12269222",
-      "part_number": "12269222",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPhone17 Pro Max 256G 6.9吋 智慧型手機 贈快充組、保護組",
+      "id": "friday:Q95755185",
+      "part_number": "Q95755185",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】Apple iPhone 15 Pro Max 256G(藍色鈦金屬) 電池70%以上",
       "category": "iphone",
       "category_label": "iPhone",
       "price": 42900,
@@ -4125,12 +4330,11 @@
       "category_label": "Mac",
       "price": 23900,
       "price_formatted": "NT$23,900",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-原廠保固中-MacBook-Neo-13吋-A18-Pro晶片-6核心CPU-5核心GPU--12326606.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/DEC3896B92-SP-23700526.jpg",
+      "url": "https://shopping.friday.tw/ec2/product?pid=95755185",
+      "image": "https://pic.shopping.friday.tw/images/product/3191/95755185/261104164010/95755185_0.webp",
       "specs": {
-        "model": "MacBook Neo",
-        "capacity": "512GB",
-        "screen_size": "13 吋"
+        "model": "iPhone 15 Pro Max",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4138,26 +4342,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
+          "date": "2026-12-12T23:33:52+08:00",
           "price": 23900
         }
       ]
     },
     {
-      "id": "yahoo:12349147",
-      "part_number": "12349147",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "【福利品】Apple iPad 8 10.2吋 32G WIFI版 平板電腦 蘋果 原廠公司貨",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 5699,
-      "price_formatted": "NT$5,699",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-iPad-8-10-2吋-32G-WIFI版-平板電腦-蘋果-原廠公司貨-12349147.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/F4C19B51F6-SP-23834192.jpg",
+      "id": "friday:Q96652146",
+      "part_number": "Q96652146",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】Apple iPhone 16 Pro Max 256G(沙漠色鈦金屬) 電池80%以上",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 28490,
+      "price_formatted": "NT$28,490",
+      "url": "https://shopping.friday.tw/ec2/product?pid=96652146",
+      "image": "https://pic.shopping.friday.tw/images/product/3221/96652146/261110175651/96652146_0.webp",
       "specs": {
-        "model": "iPad",
-        "screen_size": "10.2 吋"
+        "model": "iPhone 16 Pro Max",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4165,27 +4369,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 5699
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 28490
         }
       ]
     },
     {
-      "id": "yahoo:12214134",
-      "part_number": "12214134",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "全新福利品 【Apple】iPad Air M4 128GB 13吋 Wi-Fi - 2026平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 29000,
-      "price_formatted": "NT$29,000",
-      "url": "https://tw.buy.yahoo.com/gdsale/全新福利品-Apple-iPad-Air-M4-128GB-13吋-Wi-Fi-2026平板電腦-12214134.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/53D18906AD-SP-23248982.jpg",
+      "id": "friday:Q96652150",
+      "part_number": "Q96652150",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】Apple iPhone 17 Pro 256G(銀色) 電池80%以上",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 35490,
+      "price_formatted": "NT$35,490",
+      "url": "https://shopping.friday.tw/ec2/product?pid=96652150",
+      "image": "https://pic.shopping.friday.tw/images/product/3221/96652150/261110175817/96652150_0.webp",
       "specs": {
-        "model": "iPad Air",
-        "capacity": "128GB",
-        "screen_size": "13 吋"
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4193,27 +4396,25 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 29000
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 35490
         }
       ]
     },
     {
-      "id": "yahoo:11959007",
-      "part_number": "11959007",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "全新福利品 Apple蘋果 iPad 11 A16 11吋 Wi-Fi 128G-2025平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 13100,
-      "price_formatted": "NT$13,100",
-      "url": "https://tw.buy.yahoo.com/gdsale/全新福利品-Apple蘋果-iPad-11-A16-11吋-Wi-Fi-128G-2025平板電腦-11959007.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/7372534D80-SP-21937745.jpg",
+      "id": "friday:Q96912503",
+      "part_number": "Q96912503",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple Watch Series 11 GPS 46mm S11 鋁金屬+太空灰黑運動錶帶M/L 贈充電座 福利品",
+      "category": "watch",
+      "category_label": "Apple Watch",
+      "price": 8970,
+      "price_formatted": "NT$8,970",
+      "url": "https://shopping.friday.tw/ec2/product?pid=96912503",
+      "image": "https://pic.shopping.friday.tw/images/product/471/14131065/261113152329/14131065_0.webp",
       "specs": {
-        "model": "iPad",
-        "capacity": "128GB",
-        "screen_size": "11 吋"
+        "model": "Apple Watch Series 11"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4221,27 +4422,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 13100
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 8970
         }
       ]
     },
     {
-      "id": "yahoo:11959089",
-      "part_number": "11959089",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "全新福利品 Apple蘋果 iPad 11 A16 11吋 Wi-Fi 256G-2025平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 16400,
-      "price_formatted": "NT$16,400",
-      "url": "https://tw.buy.yahoo.com/gdsale/全新福利品-Apple蘋果-iPad-11-A16-11吋-Wi-Fi-256G-2025平板電腦-11959089.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/7372534D80-SP-21937831.jpg",
+      "id": "friday:Q97200068",
+      "part_number": "Q97200068",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A級福利品】Apple iPhone 17 256G 贈玻璃貼+保護套(8成新/電健90以上)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25490,
+      "price_formatted": "NT$25,490",
+      "url": "https://shopping.friday.tw/ec2/product?pid=97200068",
+      "image": "https://pic.shopping.friday.tw/images/product/471/14151838/261118132713/14151838_0.webp",
       "specs": {
-        "model": "iPad",
-        "capacity": "256GB",
-        "screen_size": "11 吋"
+        "model": "iPhone 17",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4249,25 +4449,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 16400
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 25490
         }
       ]
     },
     {
-      "id": "yahoo:12217164",
-      "part_number": "12217164",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "DUX DUCIS Apple 蘋果 iPad 10.9(2022) / iPad 11(A16) VERS 筆槽防摔皮套 (福利品)",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 450,
-      "price_formatted": "NT$450",
-      "url": "https://tw.buy.yahoo.com/gdsale/DUX-DUCIS-Apple-蘋果-iPad-10-9-2022-iPad-11-A16-VERS-12217164.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/0EE89B8E42-SP-23260392.jpg",
+      "id": "friday:Q97205888",
+      "part_number": "Q97205888",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A級福利品】Apple iPhone 15 PRO MAX 512G 贈玻璃貼+保護套(近新/電健100%)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 28990,
+      "price_formatted": "NT$28,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=97205888",
+      "image": "https://pic.shopping.friday.tw/images/product/471/14152189/261116174937/14152189_0.webp",
       "specs": {
-        "model": "iPad"
+        "model": "iPhone 15 PRO MAX",
+        "capacity": "512GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4275,26 +4476,131 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 450
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 28990
         }
       ]
     },
     {
-      "id": "yahoo:12325493",
-      "part_number": "12325493",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "福利品 Apple 2025 iPad Pro M5 (11吋 / 512GB / WiFi ) 含APPLE CARE+",
+      "id": "friday:Q97319471",
+      "part_number": "Q97319471",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】Apple AirPods 5 降噪(ANC)(白) 全新未拆封",
+      "category": "audio",
+      "category_label": "AirPods / HomePod",
+      "price": 4190,
+      "price_formatted": "NT$4,190",
+      "url": "https://shopping.friday.tw/ec2/product?pid=97319471",
+      "image": "https://pic.shopping.friday.tw/images/product/3206/96208267/261106122225/96208267_0.webp",
+      "specs": {
+        "model": "AirPods 5"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 4190
+        }
+      ]
+    },
+    {
+      "id": "friday:Q97379259",
+      "part_number": "Q97379259",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】原廠盒裝九成五新_iPhone 18 Pro 2TB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 79500,
+      "price_formatted": "NT$79,500",
+      "url": "https://shopping.friday.tw/ec2/product?pid=97379259",
+      "image": "https://pic.shopping.friday.tw/images/product/472/14161248/261118101555/14161248_0.webp",
+      "specs": {
+        "model": "iPhone 18 Pro",
+        "capacity": "2TB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 79500
+        }
+      ]
+    },
+    {
+      "id": "friday:Q97638067",
+      "part_number": "Q97638067",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone Air 256G 贈好禮組 原廠保固 S級福利品",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 30910,
+      "price_formatted": "NT$30,910",
+      "url": "https://shopping.friday.tw/ec2/product?pid=97638067",
+      "image": "https://pic.shopping.friday.tw/images/product/432/12960137/114326/12960137_0.webp",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 30910
+        }
+      ]
+    },
+    {
+      "id": "friday:Q98670728",
+      "part_number": "Q98670728",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPad mini 第6代 Wi-Fi/256G/紫色 保固6個月 福利品",
       "category": "ipad",
       "category_label": "iPad",
-      "price": 35990,
-      "price_formatted": "NT$35,990",
-      "url": "https://tw.buy.yahoo.com/gdsale/福利品-Apple-2025-iPad-Pro-M5-11吋-512GB-WiFi-含APPLE-C-12325493.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/2B66FF2A32-SP-23697342.jpg",
+      "price": 11970,
+      "price_formatted": "NT$11,970",
+      "url": "https://shopping.friday.tw/ec2/product?pid=98670728",
+      "image": "https://pic.shopping.friday.tw/images/product/2521/75658217/170656/75658217_0.webp",
+      "specs": {
+        "model": "iPad mini",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 11970
+        }
+      ]
+    },
+    {
+      "id": "friday:Q98673632",
+      "part_number": "Q98673632",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPad Pro 11吋(第2代) WiFi 太空灰色 A2228 福利品",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 11970,
+      "price_formatted": "NT$11,970",
+      "url": "https://shopping.friday.tw/ec2/product?pid=98673632",
+      "image": "https://pic.shopping.friday.tw/images/product/3289/98673632/261127152602/98673632_0.webp",
       "specs": {
         "model": "iPad Pro",
-        "capacity": "512GB",
         "screen_size": "11 吋"
       },
       "badge": "賣場福利品",
@@ -4303,27 +4609,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 35990
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 11970
         }
       ]
     },
     {
-      "id": "yahoo:11978543",
-      "part_number": "11978543",
-      "source": "yahoo",
-      "source_label": "Yahoo 購物中心",
-      "title": "全新福利品 Apple蘋果iPad Air 11吋 5G 128G 2024-MUXG3TA 平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 14900,
-      "price_formatted": "NT$14,900",
-      "url": "https://tw.buy.yahoo.com/gdsale/全新福利品-Apple蘋果iPad-Air-11吋-5G-128G-2024-MUXG3TA-平板電-11978543.html",
-      "image": "https://img.yec.tw/zp/MerchandiseImages/4F00944E61-SP-22037966.jpg",
+      "id": "friday:Q99449631",
+      "part_number": "Q99449631",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【贈磁吸殼+快充組+耳機】Apple iPhone 16 Pro Max 256GB (品況佳/附國際檢測認證單/保固6個月福利品)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 31700,
+      "price_formatted": "NT$31,700",
+      "url": "https://shopping.friday.tw/ec2/product?pid=99449631",
+      "image": "https://pic.shopping.friday.tw/images/product/476/14298953/261211165400/14298953_0.webp",
       "specs": {
-        "model": "iPad Air",
-        "capacity": "128GB",
-        "screen_size": "11 吋"
+        "model": "iPhone 16 Pro Max",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -4331,8 +4636,8 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 14900
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 31700
         }
       ]
     },
@@ -4679,1124 +4984,487 @@
       "title": "MacBook Neo Apple A18 Pro 晶片 - 靛青色 (整修品)",
       "category": "mac",
       "category_label": "Mac",
-      "price": 20490,
-      "price_formatted": "NT$20,490",
-      "url": "https://www.apple.com/tw/shop/product/fhff4ta/a/MacBook-Neo-Apple-A18-Pro-%E6%99%B6%E7%89%87-%E9%9D%9B%E9%9D%92%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-indigo-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xZTZmdldtQTZla096VGlTcHp4bXJNRDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXF4NVVsckRFNVFNSVZpVms5Mzdaamo&traceId=1",
+      "price": 19000,
+      "price_formatted": "NT$19,000",
+      "url": "https://shopping.friday.tw/ec2/product?pid=100472217",
+      "image": "https://pic.shopping.friday.tw/images/product/3349/100472217/261209140949/100472217_0.webp",
       "specs": {
         "model": "MacBook Neo",
-        "screen_size": "13 吋",
         "capacity": "256GB",
-        "memory": "8GB",
-        "color": "靛青色",
-        "year": "2026"
+        "screen_size": "13 吋"
       },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
       "price_history": [
         {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 20490
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 19000
         }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
+      ]
     },
     {
-      "part_number": "G1H80TA/A",
-      "title": "13 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 42900,
-      "price_formatted": "NT$42,900",
-      "url": "https://www.apple.com/tw/shop/product/g1h80ta/a/13-%E5%90%8B-MacBook-Air-Apple-M4-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-10-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%A9%E8%97%8D%E8%89%B2-(%E6%95%B4%E4%BF%AE%E5%93%81)",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-skyblue-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FINVUvTlk5V2lDV2FaRTlna2QycTZYRnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFdMZ1c4OEEvclZ2SVN6Zk5mOStDU2c&traceId=1",
+      "id": "friday:Q52906487",
+      "part_number": "Q52906487",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro Max 256G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27652,
+      "price_formatted": "NT$27,652",
+      "url": "https://shopping.friday.tw/ec2/product?pid=52906487",
+      "image": "https://pic.shopping.friday.tw/images/product/340/10211982/145318/10211982_0.webp",
       "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "1TB",
-        "memory": "16GB",
-        "color": "天藍色",
-        "year": "2025"
+        "model": "iPhone 16 Pro Max",
+        "capacity": "256GB"
       },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
       "price_history": [
         {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 42900
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 27652
         }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
+      ]
     },
     {
-      "part_number": "FDHC4TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/fdhc4ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2hxVzNLdGZhT0xYTkVqMGJ2Q2V0cmlIaWV5SG1KWWRSb1RMSkNqUDJYZHY&traceId=1",
+      "id": "friday:Q77551291",
+      "part_number": "Q77551291",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 Pro 512G 贈迪士尼支架+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 37210,
+      "price_formatted": "NT$37,210",
+      "url": "https://shopping.friday.tw/ec2/product?pid=77551291",
+      "image": "https://pic.shopping.friday.tw/images/product/431/12959207/123531/12959207_0.webp",
       "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "1TB",
-        "memory": "16GB",
-        "color": "星光色",
-        "year": "2026"
+        "model": "iPhone 17 Pro",
+        "capacity": "512GB"
       },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
       "price_history": [
         {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 37210
         }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
+      ]
     },
     {
-      "part_number": "FDHF4TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/fdhf4ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "id": "friday:Q77551846",
+      "part_number": "Q77551846",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 Pro Max 512G 贈行動電源 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 40210,
+      "price_formatted": "NT$40,210",
+      "url": "https://shopping.friday.tw/ec2/product?pid=77551846",
+      "image": "https://pic.shopping.friday.tw/images/product/431/12959291/143250/12959291_0.webp",
       "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "1TB",
-        "memory": "16GB",
-        "color": "午夜色",
-        "year": "2026"
+        "model": "iPhone 17 Pro Max",
+        "capacity": "512GB"
       },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
       "price_history": [
         {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 40210
         }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
+      ]
     },
     {
-      "part_number": "FDHJ4TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/fdhj4ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQ2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlCZDhnSVl6OTRJcDZrRVlWaFFQblE&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "1TB",
-        "memory": "16GB",
-        "color": "天藍色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1L01TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/g1l01ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm5vRmR5N1k0RWNXeWI2UUNjbHVoRHc&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "銀色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1L31TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/g1l31ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2hxVzNLdGZhT0xYTkVqMGJ2Q2V0cmlIaWV5SG1KWWRSb1RMSkNqUDJYZHY&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "星光色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1L61TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/g1l61ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "午夜色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1L91TA/A",
-      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 45400,
-      "price_formatted": "NT$45,400",
-      "url": "https://www.apple.com/tw/shop/product/g1l91ta/a",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQ2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlCZDhnSVl6OTRJcDZrRVlWaFFQblE&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "天藍色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 45400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FWUU3TA/A",
-      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路 - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 46300,
-      "price_formatted": "NT$46,300",
-      "url": "https://www.apple.com/tw/shop/product/fwuu3ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnYlFUb0ZSMW9kR1Vuc0x1WDFDR3ZRNklnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXV2a0pBSTZYNXNPMUVsVUwxRzhHK0JnNGVjVzBnbEZmbUJGTlFHOFpPb2U&traceId=1",
-      "specs": {
-        "model": "iMac",
-        "screen_size": "24-吋",
-        "capacity": "256GB",
-        "memory": "16GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 46300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FWV13TA/A",
-      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路 - 藍色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 46300,
-      "price_formatted": "NT$46,300",
-      "url": "https://www.apple.com/tw/shop/product/fwv13ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E8%97%8D%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
-      "specs": {
-        "model": "iMac",
-        "screen_size": "24-吋",
-        "capacity": "256GB",
-        "memory": "16GB",
-        "color": "藍色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 46300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1DF0TA/A",
-      "title": "15 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 48800,
-      "price_formatted": "NT$48,800",
-      "url": "https://www.apple.com/tw/shop/product/g1df0ta/a/15-%E5%90%8B-MacBook-Air-Apple-M4-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-10-%E6%A0%B8%E5%BF%83-GPU-%E6%98%9F%E5%85%89%E8%89%B2-(%E6%95%B4%E4%BF%AE%E5%93%81)",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m4-starlight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=aXh2djVPaDJVSUtvM2FsZmN0NGxlZllITVpkM2ZCOENYUFlZWGs3bk1CcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3JzeVRhV3NiYnhEMVZmN2laN2hTdTZWZWZKZEpnTUg2bTJtOU9qU1hvcWw&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "15 吋",
-        "capacity": "1TB",
-        "memory": "16GB",
-        "color": "星光色",
-        "year": "2025"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 48800
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1DH0TA/A",
-      "title": "15 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 48800,
-      "price_formatted": "NT$48,800",
-      "url": "https://www.apple.com/tw/shop/product/g1dh0ta/a/15-%E5%90%8B-MacBook-Air-Apple-M4-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-10-%E6%A0%B8%E5%BF%83-GPU-%E5%8D%88%E5%A4%9C%E8%89%B2-(%E6%95%B4%E4%BF%AE%E5%93%81)",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m4-midnight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=aXh2djVPaDJVSUtvM2FsZmN0NGxlUUpQK2FzS25mbnVTcVVpU2Z2MzcyWE5PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3F0cjlkc1pDOWxmcW1tNFJpTXFNM1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-      "specs": {
-        "model": "MacBook Air",
-        "screen_size": "15 吋",
-        "capacity": "1TB",
-        "memory": "16GB",
-        "color": "午夜色",
-        "year": "2025"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 48800
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2H3TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 12 核心 CPU 與 16 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 60400,
-      "price_formatted": "NT$60,400",
-      "url": "https://www.apple.com/tw/shop/product/fx2h3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-12-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-16-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 60400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2T3TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 73600,
-      "price_formatted": "NT$73,600",
-      "url": "https://www.apple.com/tw/shop/product/fx2t3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 73600
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2X3TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 73600,
-      "price_formatted": "NT$73,600",
-      "url": "https://www.apple.com/tw/shop/product/fx2x3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "512GB",
-        "memory": "24GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 73600
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2F3TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 75900,
-      "price_formatted": "NT$75,900",
-      "url": "https://www.apple.com/tw/shop/product/fx2f3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvTXExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm85SU5KZXphdjAxT1VvTHRKRzlhcWM&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "1TB",
-        "memory": "24GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 75900
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2J3TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 75900,
-      "price_formatted": "NT$75,900",
-      "url": "https://www.apple.com/tw/shop/product/fx2j3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "1TB",
-        "memory": "24GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 75900
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1FF5TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU、奈米紋理顯示器 - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 80400,
-      "price_formatted": "NT$80,400",
-      "url": "https://www.apple.com/tw/shop/product/g1ff5ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU%E5%A5%88%E7%B1%B3%E7%B4%8B%E7%90%86%E9%A1%AF%E7%A4%BA%E5%99%A8-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "1TB",
-        "memory": "24GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 80400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FGE44TA/A",
-      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 84900,
-      "price_formatted": "NT$84,900",
-      "url": "https://www.apple.com/tw/shop/product/fge44ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "24GB",
-        "color": "銀色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 84900
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FGEA4TA/A",
-      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 84900,
-      "price_formatted": "NT$84,900",
-      "url": "https://www.apple.com/tw/shop/product/fgea4ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "24GB",
-        "color": "太空黑色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 84900
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1K56TA/A",
-      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路 - 藍色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 88000,
-      "price_formatted": "NT$88,000",
-      "url": "https://www.apple.com/tw/shop/product/g1k56ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E8%97%8D%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
-      "specs": {
-        "model": "iMac",
-        "screen_size": "24-吋",
-        "capacity": "2TB",
-        "memory": "32GB",
-        "color": "藍色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 88000
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2U3TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 91300,
-      "price_formatted": "NT$91,300",
-      "url": "https://www.apple.com/tw/shop/product/fx2u3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "512GB",
-        "memory": "48GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 91300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2Y3TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 91300,
-      "price_formatted": "NT$91,300",
-      "url": "https://www.apple.com/tw/shop/product/fx2y3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "512GB",
-        "memory": "48GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 91300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1K82TA/A",
-      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路、奈米紋理玻璃 - 橙色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 93900,
-      "price_formatted": "NT$93,900",
-      "url": "https://www.apple.com/tw/shop/product/g1k82ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E5%A5%88%E7%B1%B3-%E7%B4%8B%E7%90%86-%E7%8E%BB%E7%92%83-%E6%A9%99%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-orange-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnWWJrTzZid01Ic2tOQkc4UU4ySUt5dUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXRrVllVcW14aFlQcVdrNFYvQU5rNjJsNFBLT1ZkWkl2NkpHV1I2K0k3SFU&traceId=1",
-      "specs": {
-        "model": "iMac",
-        "screen_size": "24-吋",
-        "capacity": "2TB",
-        "memory": "32GB",
-        "color": "橙色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 93900
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2G3TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 101300,
-      "price_formatted": "NT$101,300",
-      "url": "https://www.apple.com/tw/shop/product/fx2g3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvTXExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm85SU5KZXphdjAxT1VvTHRKRzlhcWM&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "1TB",
-        "memory": "36GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 101300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2K3TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 101300,
-      "price_formatted": "NT$101,300",
-      "url": "https://www.apple.com/tw/shop/product/fx2k3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "1TB",
-        "memory": "36GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 101300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FGEC4TA/A",
-      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 102800,
-      "price_formatted": "NT$102,800",
-      "url": "https://www.apple.com/tw/shop/product/fgec4ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "48GB",
-        "color": "太空黑色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 102800
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2V3TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 106400,
-      "price_formatted": "NT$106,400",
-      "url": "https://www.apple.com/tw/shop/product/fx2v3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "36GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 106400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX303TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 106400,
-      "price_formatted": "NT$106,400",
-      "url": "https://www.apple.com/tw/shop/product/fx303ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "36GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 106400
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1FF9TA/A",
-      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU、奈米紋理顯示器 - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 113100,
-      "price_formatted": "NT$113,100",
-      "url": "https://www.apple.com/tw/shop/product/g1ff9ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU%E5%A5%88%E7%B1%B3%E7%B4%8B%E7%90%86%E9%A1%AF%E7%A4%BA%E5%99%A8-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "14 吋",
-        "capacity": "2TB",
-        "memory": "48GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 113100
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX2W3TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 16 核心 CPU 與 40 核心 GPU - 銀色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 127100,
-      "price_formatted": "NT$127,100",
-      "url": "https://www.apple.com/tw/shop/product/fx2w3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-16-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-40-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "48GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 127100
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FX313TA/A",
-      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 16 核心 CPU 與 40 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 127100,
-      "price_formatted": "NT$127,100",
-      "url": "https://www.apple.com/tw/shop/product/fx313ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-16-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-40-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "1TB",
-        "memory": "48GB",
-        "color": "太空黑色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 127100
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "G1N04TA/A",
-      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 159300,
-      "price_formatted": "NT$159,300",
-      "url": "https://www.apple.com/tw/shop/product/g1n04ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-      "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋",
-        "capacity": "4TB",
-        "memory": "64GB",
-        "color": "太空黑色",
-        "year": "2026"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 159300
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FNYC3TA/A",
-      "title": "11 吋 iPad Pro Wi-Fi + 行動網路 128GB (第 4 代) 太空灰色 (整修品)",
+      "id": "friday:Q78663560",
+      "part_number": "Q78663560",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【福利品】原廠盒裝九成五新_iPad Air 11吋 Wi-Fi 256G",
       "category": "ipad",
       "category_label": "iPad",
-      "price": 27500,
-      "price_formatted": "NT$27,500",
-      "url": "https://www.apple.com/tw/shop/product/fnyc3ta/a/11-%E5%90%8B-iPad-Pro-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF-128GB-%E7%AC%AC-4-%E4%BB%A3-%E5%A4%AA%E7%A9%BA%E7%81%B0%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05aa3VnS2I4VXhNcU9FdDFSOGRkWUtRWGxjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1yOE1Rek11ODVHL0tJTDlEYTNsTjlB&traceId=1",
+      "price": 24500,
+      "price_formatted": "NT$24,500",
+      "url": "https://shopping.friday.tw/ec2/product?pid=78663560",
+      "image": "https://pic.shopping.friday.tw/images/product/2567/77039036/145404/77039036_0.webp",
       "specs": {
-        "model": "iPad Pro 11 吋",
-        "screen_size": "11 吋",
-        "capacity": "128GB",
-        "color": "太空灰色",
-        "year": "2022"
+        "model": "iPad Air",
+        "capacity": "256GB",
+        "screen_size": "11 吋"
       },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
       "price_history": [
         {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 27500
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 24500
         }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
+      ]
     },
     {
-      "part_number": "FNYF3TA/A",
-      "title": "11 吋 iPad Pro Wi-Fi + 行動網路 256GB (第 4 代) 銀色 (整修品)",
+      "id": "friday:Q81846519",
+      "part_number": "Q81846519",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro 256G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25790,
+      "price_formatted": "NT$25,790",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846519",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222198/123200/13222198_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 25790
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846523",
+      "part_number": "Q81846523",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro 128G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 22790,
+      "price_formatted": "NT$22,790",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846523",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222199/122910/13222199_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 22790
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846527",
+      "part_number": "Q81846527",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro 512G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 30580,
+      "price_formatted": "NT$30,580",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846527",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222200/123359/13222200_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 30580
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846535",
+      "part_number": "Q81846535",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro Max 256G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 29790,
+      "price_formatted": "NT$29,790",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846535",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222202/123624/13222202_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 29790
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846550",
+      "part_number": "Q81846550",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro Max 512G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 33590,
+      "price_formatted": "NT$33,590",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846550",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222205/124502/13222205_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro Max",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 33590
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846561",
+      "part_number": "Q81846561",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 Pro 256G 贈迪士尼支架+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 31790,
+      "price_formatted": "NT$31,790",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846561",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222207/155503/13222207_0.webp",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 31790
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846570",
+      "part_number": "Q81846570",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 512G 贈迪士尼支架+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 33490,
+      "price_formatted": "NT$33,490",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846570",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222209/155008/13222209_0.webp",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 33490
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846572",
+      "part_number": "Q81846572",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 Pro Max 1TB 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 51990,
+      "price_formatted": "NT$51,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846572",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222210/160458/13222210_0.webp",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "1TB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 51990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846581",
+      "part_number": "Q81846581",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 17 Pro Max 256G 贈行動電源 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 35090,
+      "price_formatted": "NT$35,090",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846581",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222214/160206/13222214_0.webp",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 35090
+        }
+      ]
+    },
+    {
+      "id": "friday:Q81846594",
+      "part_number": "Q81846594",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone Air 256G 贈迪士尼支架+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 30990,
+      "price_formatted": "NT$30,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=81846594",
+      "image": "https://pic.shopping.friday.tw/images/product/440/13222218/161843/13222218_0.webp",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 30990
+        }
+      ]
+    },
+    {
+      "id": "friday:Q9257634",
+      "part_number": "Q9257634",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 Pro 128G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 20474,
+      "price_formatted": "NT$20,474",
+      "url": "https://shopping.friday.tw/ec2/product?pid=9257634",
+      "image": "https://pic.shopping.friday.tw/images/product/327/9817210/142950/9817210_0.webp",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 20474
+        }
+      ]
+    },
+    {
+      "id": "friday:Q9257640",
+      "part_number": "Q9257640",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPhone 16 128G 贈行動電源+好禮組 保固6個月 福利品 福利機",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 19310,
+      "price_formatted": "NT$19,310",
+      "url": "https://shopping.friday.tw/ec2/product?pid=9257640",
+      "image": "https://pic.shopping.friday.tw/images/product/327/9827875/142153/9827875_0.webp",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 19310
+        }
+      ]
+    },
+    {
+      "id": "friday:Q98673805",
+      "part_number": "Q98673805",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "Apple iPad Air M4 11吋/WiFi/紫色 A3459 S級福利品 原廠保固",
       "category": "ipad",
       "category_label": "iPad",
-      "price": 30500,
-      "price_formatted": "NT$30,500",
-      "url": "https://www.apple.com/tw/shop/product/fnyf3ta/a/11-%E5%90%8B-iPad-Pro-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF-256GB-%E7%AC%AC-4-%E4%BB%A3-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-silver-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05abStWbkZXYW40bTlXNldlNm5YZnFVbXlOQTJvU0pKNDJ3ZVZKb1I1WkdNczUyTGQvczVjTzVnd1B6UVQwaE1kY2g1U3ZGSWs2K2p6U1NkQWJBV2Y2N2ZkN3NJb0NhTEoxU00xK1pHNnlBTU9R&traceId=1",
+      "price": 19910,
+      "price_formatted": "NT$19,910",
+      "url": "https://shopping.friday.tw/ec2/product?pid=98673805",
+      "image": "https://pic.shopping.friday.tw/images/product/3289/98673805/261127153421/98673805_0.webp",
       "specs": {
-        "model": "iPad Pro 11 吋",
-        "screen_size": "11 吋",
-        "capacity": "256GB",
-        "color": "銀色",
-        "year": "2022"
+        "model": "iPad Air",
+        "screen_size": "11 吋"
       },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:33:52+08:00",
+      "last_seen": "2026-12-12T23:33:52+08:00",
+      "is_new": true,
       "price_history": [
         {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 30500
+          "date": "2026-12-12T23:33:52+08:00",
+          "price": 19910
         }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FNYE3TA/A",
-      "title": "11 吋 iPad Pro Wi-Fi + 行動網路 256GB (第 4 代) 太空灰色 (整修品)",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 30500,
-      "price_formatted": "NT$30,500",
-      "url": "https://www.apple.com/tw/shop/product/fnye3ta/a/11-%E5%90%8B-iPad-Pro-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF-256GB-%E7%AC%AC-4-%E4%BB%A3-%E5%A4%AA%E7%A9%BA%E7%81%B0%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05aa3VnS2I4VXhNcU9FdDFSOGRkWUtRWGxjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1yOE1Rek11ODVHL0tJTDlEYTNsTjlB&traceId=1",
-      "specs": {
-        "model": "iPad Pro 11 吋",
-        "screen_size": "11 吋",
-        "capacity": "256GB",
-        "color": "太空灰色",
-        "year": "2022"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 30500
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FVW23TA/A",
-      "title": "11 吋 iPad Pro (M4) Wi-Fi + 行動網路機型 256GB 配備標準玻璃 - 銀色 (整修品)",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 36100,
-      "price_formatted": "NT$36,100",
-      "url": "https://www.apple.com/tw/shop/product/fvw23ta/a/11-%E5%90%8B-iPad-Pro-M4-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF%E6%A9%9F%E5%9E%8B-256GB-%E9%85%8D%E5%82%99%E6%A8%99%E6%BA%96%E7%8E%BB%E7%92%83-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-8th-gen-cell-silver-202512?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnZ1BzM2NoSStnaEVwdnU1bDBYU2xaTVUxZmhhY0IxN2o3REl6bDRGV3FYbUdISFp6MzIza09rK2dlcTFuK1R5MTUyTGQvczVjTzVnd1B6UVQwaE1kY2lmdGJqcjU0TEpZZzNUdFFUcDJEZDA0S3lKM1JTQnF5dlhLQzZYMG93dGpn&traceId=1",
-      "specs": {
-        "model": "iPad Pro 11 吋",
-        "screen_size": "11 吋",
-        "capacity": "256GB",
-        "color": "銀色",
-        "year": "2024"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 36100
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
-    },
-    {
-      "part_number": "FN893TA/A",
-      "title": "Apple TV 4K 128GB (第 3 代) Wi-Fi+乙太網路 (整修品)",
-      "category": "appletv",
-      "category_label": "Apple TV",
-      "price": 7200,
-      "price_formatted": "NT$7,200",
-      "url": "https://www.apple.com/tw/shop/product/fn893ta/a/apple-tv-4k-128gb-%E7%AC%AC-3-%E4%BB%A3-wi-fi%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E6%95%B4%E4%BF%AE%E5%93%81",
-      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
-      "specs": {
-        "model": "Apple TV 4K"
-      },
-      "shipping": "24 小時內",
-      "first_seen": "2026-12-12T23:18:13+08:00",
-      "last_seen": "2026-12-12T23:19:14+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:18:13+08:00",
-          "price": 7200
-        }
-      ],
-      "sold_out_at": "2026-12-12T23:23:36+08:00"
+      ]
     }
   ],
+  "recently_sold_out": [],
   "history": [
     {
       "timestamp": "2026-12-12T23:18:13+08:00",
