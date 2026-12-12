@@ -1,6 +1,7 @@
 (() => {
   const state = {
     data: null,
+    source: "all",
     category: "all",
     model: "all",
     memory: "all",
@@ -16,6 +17,7 @@
     statNew: document.getElementById("statNew"),
     statMinPrice: document.getElementById("statMinPrice"),
     statSoldOut: document.getElementById("statSoldOut"),
+    sourceTabs: document.getElementById("sourceTabs"),
     categoryTabs: document.getElementById("categoryTabs"),
     searchInput: document.getElementById("searchInput"),
     modelFilter: document.getElementById("modelFilter"),
@@ -71,13 +73,56 @@
     els.statSoldOut.textContent = soldOutCount.toLocaleString();
   }
 
-  function renderCategories(data) {
+  function renderSources(data) {
     const total = (data.items || []).length;
-    const cats = data.categories || [];
-    const tabs = [
-      { id: "all", label: "全部", count: total },
-      ...cats,
-    ];
+    const sources = data.sources || [];
+    const tabs = [{ id: "all", label: "全部通路", count: total }, ...sources];
+
+    els.sourceTabs.innerHTML = tabs
+      .map(
+        (src) => `
+        <button
+          type="button"
+          class="src-tab ${state.source === src.id ? "active" : ""}"
+          data-src="${escapeHtml(src.id)}"
+        >
+          <span>${escapeHtml(src.label)}</span>
+          <span class="cat-count">${src.count}</span>
+        </button>
+      `
+      )
+      .join("");
+
+    els.sourceTabs.querySelectorAll(".src-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.source = btn.dataset.src;
+        state.category = "all";
+        state.model = "all";
+        state.memory = "all";
+        state.capacity = "all";
+        renderSources(state.data);
+        renderCategories(state.data);
+        populateSubFilters();
+        renderProducts();
+      });
+    });
+  }
+
+  function renderCategories(data) {
+    const sourceItems = (data.items || []).filter(
+      (i) => state.source === "all" || i.source === state.source
+    );
+    const countsByCat = {};
+    for (const item of sourceItems) {
+      countsByCat[item.category] = (countsByCat[item.category] || 0) + 1;
+    }
+
+    const cats = (data.categories || []).map((c) => ({
+      id: c.id,
+      label: c.label,
+      count: countsByCat[c.id] || 0,
+    }));
+    const tabs = [{ id: "all", label: "全部分類", count: sourceItems.length }, ...cats];
 
     els.categoryTabs.innerHTML = tabs
       .map(
@@ -109,14 +154,17 @@
 
   function populateSubFilters() {
     const items = (state.data?.items || []).filter(
-      (i) => state.category === "all" || i.category === state.category
+      (i) =>
+        (state.source === "all" || i.source === state.source) &&
+        (state.category === "all" || i.category === state.category)
     );
 
     const fillSelect = (selectEl, key, defaultLabel) => {
       const values = Array.from(
         new Set(items.map((i) => i.specs?.[key]).filter(Boolean))
       ).sort((a, b) => a.localeCompare(b, "zh-Hant"));
-      selectEl.innerHTML = `<option value="all">${defaultLabel}</option>` +
+      selectEl.innerHTML =
+        `<option value="all">${defaultLabel}</option>` +
         values
           .map((v) => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`)
           .join("");
@@ -130,6 +178,7 @@
 
   function hasActiveFilters() {
     return (
+      state.source !== "all" ||
       state.category !== "all" ||
       state.model !== "all" ||
       state.memory !== "all" ||
@@ -144,6 +193,7 @@
     const q = state.query.trim().toLowerCase();
 
     const filtered = items.filter((item) => {
+      if (state.source !== "all" && item.source !== state.source) return false;
       if (state.category !== "all" && item.category !== state.category) return false;
       if (state.model !== "all" && item.specs?.model !== state.model) return false;
       if (state.memory !== "all" && item.specs?.memory !== state.memory) return false;
@@ -154,6 +204,7 @@
           item.title,
           item.part_number,
           item.category_label,
+          item.source_label,
           ...Object.values(item.specs || {}),
         ]
           .join(" ")
@@ -203,11 +254,16 @@
           .map((s) => `<span class="spec-pill">${escapeHtml(s)}</span>`)
           .join("");
 
+        const srcClass = `src-${escapeHtml(item.source || "apple_tw")}`;
+
         return `
           <article class="product-card">
             <div>
               <div class="card-top">
-                <span class="badge-cat">${escapeHtml(item.category_label)}</span>
+                <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                  <span class="badge-src ${srcClass}">${escapeHtml(item.source_label || "Apple 台灣官網")}</span>
+                  <span class="badge-cat">${escapeHtml(item.category_label)}</span>
+                </div>
                 ${item.is_new ? '<span class="badge-new">新上架</span>' : ""}
               </div>
               <div class="card-img-wrap">
@@ -254,7 +310,7 @@
         <div class="soldout-item">
           <div>
             <p class="soldout-title">${escapeHtml(item.title)}</p>
-            <div class="soldout-meta">${escapeHtml(item.part_number)} · 下架時間 ${formatTaipeiTime(item.sold_out_at)}</div>
+            <div class="soldout-meta">${escapeHtml(item.source_label || "")} · ${escapeHtml(item.part_number)} · 下架時間 ${formatTaipeiTime(item.sold_out_at)}</div>
           </div>
           <span class="soldout-price">${escapeHtml(item.price_formatted)}</span>
         </div>
@@ -264,6 +320,7 @@
   }
 
   function resetAllFilters() {
+    state.source = "all";
     state.category = "all";
     state.model = "all";
     state.memory = "all";
@@ -276,8 +333,9 @@
     els.sortSelect.value = "default";
     els.newOnlyToggle.checked = false;
 
-    populateSubFilters();
+    renderSources(state.data);
     renderCategories(state.data);
+    populateSubFilters();
     renderProducts();
   }
 
@@ -317,6 +375,7 @@
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       state.data = await resp.json();
       renderStats(state.data);
+      renderSources(state.data);
       renderCategories(state.data);
       populateSubFilters();
       renderProducts();

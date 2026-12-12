@@ -172,15 +172,21 @@ body {
   color: var(--text-secondary);
 }
 
-/* Category Tabs */
+/* Source & Category Tabs */
+.source-bar,
 .category-bar {
   display: flex;
   gap: 8px;
-  margin-top: 22px;
+  margin-top: 18px;
   overflow-x: auto;
   padding-bottom: 4px;
 }
 
+.category-bar {
+  margin-top: 10px;
+}
+
+.src-tab,
 .cat-tab {
   appearance: none;
   border: 1px solid var(--border-light);
@@ -199,14 +205,58 @@ body {
   transition: all 0.15s ease;
 }
 
+.src-tab:hover,
 .cat-tab:hover {
   border-color: var(--border);
+}
+
+.src-tab.active {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
 }
 
 .cat-tab.active {
   background: var(--text);
   color: var(--surface);
   border-color: var(--text);
+}
+
+.badge-src {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+}
+
+.badge-src.src-apple_tw {
+  color: #1d1d1f;
+  background: #e8e8ed;
+}
+
+.badge-src.src-pchome {
+  color: #b71c1c;
+  background: rgba(211, 47, 47, 0.12);
+}
+
+.badge-src.src-yahoo {
+  color: #6a1b9a;
+  background: rgba(123, 31, 162, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  .badge-src.src-apple_tw {
+    color: #f5f5f7;
+    background: #3a3a3c;
+  }
+  .badge-src.src-pchome {
+    color: #ff8a80;
+    background: rgba(255, 82, 82, 0.18);
+  }
+  .badge-src.src-yahoo {
+    color: #ce93d8;
+    background: rgba(186, 104, 200, 0.18);
+  }
 }
 
 .cat-count {
