@@ -1,0 +1,1131 @@
+{
+  "updated_at": "2026-12-12T23:18:13+08:00",
+  "source": "https://www.apple.com/tw/shop/refurbished",
+  "total": 39,
+  "categories": [
+    {
+      "id": "mac",
+      "label": "Mac",
+      "count": 34
+    },
+    {
+      "id": "ipad",
+      "label": "iPad",
+      "count": 4
+    },
+    {
+      "id": "appletv",
+      "label": "Apple TV",
+      "count": 1
+    },
+    {
+      "id": "accessories",
+      "label": "配件",
+      "count": 0
+    },
+    {
+      "id": "homepod",
+      "label": "HomePod",
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "part_number": "FHFF4TA/A",
+      "title": "MacBook Neo Apple A18 Pro 晶片 - 靛青色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 20490,
+      "price_formatted": "NT$20,490",
+      "url": "https://www.apple.com/tw/shop/product/fhff4ta/a/MacBook-Neo-Apple-A18-Pro-%E6%99%B6%E7%89%87-%E9%9D%9B%E9%9D%92%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-indigo-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xZTZmdldtQTZla096VGlTcHp4bXJNRDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXF4NVVsckRFNVFNSVZpVms5Mzdaamo&traceId=1",
+      "specs": {
+        "model": "MacBook Neo",
+        "screen_size": "13 吋",
+        "capacity": "256GB",
+        "memory": "8GB",
+        "color": "靛青色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 20490
+        }
+      ]
+    },
+    {
+      "part_number": "G1H80TA/A",
+      "title": "13 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 42900,
+      "price_formatted": "NT$42,900",
+      "url": "https://www.apple.com/tw/shop/product/g1h80ta/a/13-%E5%90%8B-MacBook-Air-Apple-M4-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-10-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%A9%E8%97%8D%E8%89%B2-(%E6%95%B4%E4%BF%AE%E5%93%81)",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-skyblue-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FINVUvTlk5V2lDV2FaRTlna2QycTZYRnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFdMZ1c4OEEvclZ2SVN6Zk5mOStDU2c&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "1TB",
+        "memory": "16GB",
+        "color": "天藍色",
+        "year": "2025"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 42900
+        }
+      ]
+    },
+    {
+      "part_number": "FDHC4TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/fdhc4ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2hxVzNLdGZhT0xYTkVqMGJ2Q2V0cmlIaWV5SG1KWWRSb1RMSkNqUDJYZHY&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "1TB",
+        "memory": "16GB",
+        "color": "星光色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "FDHF4TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/fdhf4ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "1TB",
+        "memory": "16GB",
+        "color": "午夜色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "FDHJ4TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/fdhj4ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQ2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlCZDhnSVl6OTRJcDZrRVlWaFFQblE&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "1TB",
+        "memory": "16GB",
+        "color": "天藍色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "G1L01TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/g1l01ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm5vRmR5N1k0RWNXeWI2UUNjbHVoRHc&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "銀色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "G1L31TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/g1l31ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS2hxVzNLdGZhT0xYTkVqMGJ2Q2V0cmlIaWV5SG1KWWRSb1RMSkNqUDJYZHY&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "星光色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "G1L61TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/g1l61ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "午夜色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "G1L91TA/A",
+      "title": "13 吋 MacBook Air Apple M5 晶片配備 10 核心 CPU 與 10 核心 GPU - 天藍色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 45400,
+      "price_formatted": "NT$45,400",
+      "url": "https://www.apple.com/tw/shop/product/g1l91ta/a",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-blue-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXQ2FSOUVwai9sMDN6YXBVTWUwd1VJWUdyNGVHQk1LRGMzc2hlRVpsWWhBTWk5SGhrZjlNVDEvQUJHaFZKbmlDaXlCZDhnSVl6OTRJcDZrRVlWaFFQblE&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "天藍色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 45400
+        }
+      ]
+    },
+    {
+      "part_number": "FWUU3TA/A",
+      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路 - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 46300,
+      "price_formatted": "NT$46,300",
+      "url": "https://www.apple.com/tw/shop/product/fwuu3ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnYlFUb0ZSMW9kR1Vuc0x1WDFDR3ZRNklnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXV2a0pBSTZYNXNPMUVsVUwxRzhHK0JnNGVjVzBnbEZmbUJGTlFHOFpPb2U&traceId=1",
+      "specs": {
+        "model": "iMac",
+        "screen_size": "24-吋",
+        "capacity": "256GB",
+        "memory": "16GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 46300
+        }
+      ]
+    },
+    {
+      "part_number": "FWV13TA/A",
+      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路 - 藍色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 46300,
+      "price_formatted": "NT$46,300",
+      "url": "https://www.apple.com/tw/shop/product/fwv13ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E8%97%8D%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
+      "specs": {
+        "model": "iMac",
+        "screen_size": "24-吋",
+        "capacity": "256GB",
+        "memory": "16GB",
+        "color": "藍色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 46300
+        }
+      ]
+    },
+    {
+      "part_number": "G1DF0TA/A",
+      "title": "15 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 星光色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 48800,
+      "price_formatted": "NT$48,800",
+      "url": "https://www.apple.com/tw/shop/product/g1df0ta/a/15-%E5%90%8B-MacBook-Air-Apple-M4-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-10-%E6%A0%B8%E5%BF%83-GPU-%E6%98%9F%E5%85%89%E8%89%B2-(%E6%95%B4%E4%BF%AE%E5%93%81)",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m4-starlight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=aXh2djVPaDJVSUtvM2FsZmN0NGxlZllITVpkM2ZCOENYUFlZWGs3bk1CcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3JzeVRhV3NiYnhEMVZmN2laN2hTdTZWZWZKZEpnTUg2bTJtOU9qU1hvcWw&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "15 吋",
+        "capacity": "1TB",
+        "memory": "16GB",
+        "color": "星光色",
+        "year": "2025"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 48800
+        }
+      ]
+    },
+    {
+      "part_number": "G1DH0TA/A",
+      "title": "15 吋 MacBook Air Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU - 午夜色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 48800,
+      "price_formatted": "NT$48,800",
+      "url": "https://www.apple.com/tw/shop/product/g1dh0ta/a/15-%E5%90%8B-MacBook-Air-Apple-M4-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-10-%E6%A0%B8%E5%BF%83-GPU-%E5%8D%88%E5%A4%9C%E8%89%B2-(%E6%95%B4%E4%BF%AE%E5%93%81)",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m4-midnight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=aXh2djVPaDJVSUtvM2FsZmN0NGxlUUpQK2FzS25mbnVTcVVpU2Z2MzcyWE5PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3F0cjlkc1pDOWxmcW1tNFJpTXFNM1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "15 吋",
+        "capacity": "1TB",
+        "memory": "16GB",
+        "color": "午夜色",
+        "year": "2025"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 48800
+        }
+      ]
+    },
+    {
+      "part_number": "FX2H3TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 12 核心 CPU 與 16 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 60400,
+      "price_formatted": "NT$60,400",
+      "url": "https://www.apple.com/tw/shop/product/fx2h3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-12-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-16-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 60400
+        }
+      ]
+    },
+    {
+      "part_number": "FX2T3TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 73600,
+      "price_formatted": "NT$73,600",
+      "url": "https://www.apple.com/tw/shop/product/fx2t3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 73600
+        }
+      ]
+    },
+    {
+      "part_number": "FX2X3TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 73600,
+      "price_formatted": "NT$73,600",
+      "url": "https://www.apple.com/tw/shop/product/fx2x3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "512GB",
+        "memory": "24GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 73600
+        }
+      ]
+    },
+    {
+      "part_number": "FX2F3TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 75900,
+      "price_formatted": "NT$75,900",
+      "url": "https://www.apple.com/tw/shop/product/fx2f3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvTXExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm85SU5KZXphdjAxT1VvTHRKRzlhcWM&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "1TB",
+        "memory": "24GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 75900
+        }
+      ]
+    },
+    {
+      "part_number": "FX2J3TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 75900,
+      "price_formatted": "NT$75,900",
+      "url": "https://www.apple.com/tw/shop/product/fx2j3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "1TB",
+        "memory": "24GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 75900
+        }
+      ]
+    },
+    {
+      "part_number": "G1FF5TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU、奈米紋理顯示器 - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 80400,
+      "price_formatted": "NT$80,400",
+      "url": "https://www.apple.com/tw/shop/product/g1ff5ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU%E5%A5%88%E7%B1%B3%E7%B4%8B%E7%90%86%E9%A1%AF%E7%A4%BA%E5%99%A8-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "1TB",
+        "memory": "24GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 80400
+        }
+      ]
+    },
+    {
+      "part_number": "FGE44TA/A",
+      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 84900,
+      "price_formatted": "NT$84,900",
+      "url": "https://www.apple.com/tw/shop/product/fge44ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "24GB",
+        "color": "銀色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 84900
+        }
+      ]
+    },
+    {
+      "part_number": "FGEA4TA/A",
+      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 84900,
+      "price_formatted": "NT$84,900",
+      "url": "https://www.apple.com/tw/shop/product/fgea4ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "24GB",
+        "color": "太空黑色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 84900
+        }
+      ]
+    },
+    {
+      "part_number": "G1K56TA/A",
+      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路 - 藍色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 88000,
+      "price_formatted": "NT$88,000",
+      "url": "https://www.apple.com/tw/shop/product/g1k56ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E8%97%8D%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-blue-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnUTZ2RnZyaU1NM3ZjaUVWSGxDVVVIeGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS25vOGl1NldzcEgrS3dCQmtSQ25yRVFXZEdHNUFPR0hYUU12cjI0VlFzM1A&traceId=1",
+      "specs": {
+        "model": "iMac",
+        "screen_size": "24-吋",
+        "capacity": "2TB",
+        "memory": "32GB",
+        "color": "藍色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 88000
+        }
+      ]
+    },
+    {
+      "part_number": "FX2U3TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 91300,
+      "price_formatted": "NT$91,300",
+      "url": "https://www.apple.com/tw/shop/product/fx2u3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "512GB",
+        "memory": "48GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 91300
+        }
+      ]
+    },
+    {
+      "part_number": "FX2Y3TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 91300,
+      "price_formatted": "NT$91,300",
+      "url": "https://www.apple.com/tw/shop/product/fx2y3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "512GB",
+        "memory": "48GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 91300
+        }
+      ]
+    },
+    {
+      "part_number": "G1K82TA/A",
+      "title": "24 吋 iMac Apple M4 晶片配備 10 核心 CPU 與 10 核心 GPU、Gigabit 乙太網路、奈米紋理玻璃 - 橙色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 93900,
+      "price_formatted": "NT$93,900",
+      "url": "https://www.apple.com/tw/shop/product/g1k82ta/a/24-%E5%90%8B-imac-apple-m4-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-cpu-%E8%88%87-10-%E6%A0%B8%E5%BF%83-gpu-gigabit-%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E5%A5%88%E7%B1%B3-%E7%B4%8B%E7%90%86-%E7%8E%BB%E7%92%83-%E6%A9%99%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-touch-id-orange-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=bkJMZndVZ3FmczBxSlhwVSsrTHZnWWJrTzZid01Ic2tOQkc4UU4ySUt5dUlnUEg4RFNibTl1dHowYmhhdWtZTnZjRDZ3U3RCY3ZWM1JDUm5wVzZQNXRrVllVcW14aFlQcVdrNFYvQU5rNjJsNFBLT1ZkWkl2NkpHV1I2K0k3SFU&traceId=1",
+      "specs": {
+        "model": "iMac",
+        "screen_size": "24-吋",
+        "capacity": "2TB",
+        "memory": "32GB",
+        "color": "橙色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 93900
+        }
+      ]
+    },
+    {
+      "part_number": "FX2G3TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 101300,
+      "price_formatted": "NT$101,300",
+      "url": "https://www.apple.com/tw/shop/product/fx2g3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvTXExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm85SU5KZXphdjAxT1VvTHRKRzlhcWM&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "1TB",
+        "memory": "36GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 101300
+        }
+      ]
+    },
+    {
+      "part_number": "FX2K3TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 101300,
+      "price_formatted": "NT$101,300",
+      "url": "https://www.apple.com/tw/shop/product/fx2k3ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "1TB",
+        "memory": "36GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 101300
+        }
+      ]
+    },
+    {
+      "part_number": "FGEC4TA/A",
+      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 102800,
+      "price_formatted": "NT$102,800",
+      "url": "https://www.apple.com/tw/shop/product/fgec4ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "48GB",
+        "color": "太空黑色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 102800
+        }
+      ]
+    },
+    {
+      "part_number": "FX2V3TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 106400,
+      "price_formatted": "NT$106,400",
+      "url": "https://www.apple.com/tw/shop/product/fx2v3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "36GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 106400
+        }
+      ]
+    },
+    {
+      "part_number": "FX303TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 14 核心 CPU 與 32 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 106400,
+      "price_formatted": "NT$106,400",
+      "url": "https://www.apple.com/tw/shop/product/fx303ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-32-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "36GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 106400
+        }
+      ]
+    },
+    {
+      "part_number": "G1FF9TA/A",
+      "title": "14 吋 MacBook Pro Apple M4 Pro 晶片配備 14 核心 CPU 與 20 核心 GPU、奈米紋理顯示器 - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 113100,
+      "price_formatted": "NT$113,100",
+      "url": "https://www.apple.com/tw/shop/product/g1ff9ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M4-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-14-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU%E5%A5%88%E7%B1%B3%E7%B4%8B%E7%90%86%E9%A1%AF%E7%A4%BA%E5%99%A8-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp14-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=WjJGMFJHUEgwNFoydzVmZ0IxN1AvQk8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeUplWGYyOXhKTW1yaXp6SlJ5SDgybFhXNm9oamhpbmdGcHIwa2hOU3lmQkw&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋",
+        "capacity": "2TB",
+        "memory": "48GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 113100
+        }
+      ]
+    },
+    {
+      "part_number": "FX2W3TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 16 核心 CPU 與 40 核心 GPU - 銀色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 127100,
+      "price_formatted": "NT$127,100",
+      "url": "https://www.apple.com/tw/shop/product/fx2w3ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-16-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-40-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-silver-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2OHExTVkrVjUvZnVYc2Z5Vld3SUljU09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5RmhEYkoxU2ZPdGIyVlBtdm5vOGZ2K00&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "48GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 127100
+        }
+      ]
+    },
+    {
+      "part_number": "FX313TA/A",
+      "title": "16 吋 MacBook Pro Apple M4 Max 晶片配備 16 核心 CPU 與 40 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 127100,
+      "price_formatted": "NT$127,100",
+      "url": "https://www.apple.com/tw/shop/product/fx313ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M4-Max-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-16-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-40-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m4-spaceblack-202502?wid=800&hei=800&fmt=webp&qlt=90&.v=d04ycXJNT3FjYU8yTmdpcGxNTTc2eE8zVnlEd1o1SE05NWdMUEFHWVMzZ1ljZG5QZmJlUTZUNkI2cldmNVBMWG5ZdDMremx3N21EQS9OQlBTRXgxeU1mT3lDcEt1YU9kd3dlU3pPejJGQUFUUFRyb2RjNHk0akgzMk1vc0ErMzk&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "1TB",
+        "memory": "48GB",
+        "color": "太空黑色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 127100
+        }
+      ]
+    },
+    {
+      "part_number": "G1N04TA/A",
+      "title": "16 吋 MacBook Pro Apple M5 Pro 晶片配備 18 核心 CPU 與 20 核心 GPU - 太空黑色 (整修品)",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 159300,
+      "price_formatted": "NT$159,300",
+      "url": "https://www.apple.com/tw/shop/product/g1n04ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E5%A4%AA%E7%A9%BA%E9%BB%91%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋",
+        "capacity": "4TB",
+        "memory": "64GB",
+        "color": "太空黑色",
+        "year": "2026"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 159300
+        }
+      ]
+    },
+    {
+      "part_number": "FNYC3TA/A",
+      "title": "11 吋 iPad Pro Wi-Fi + 行動網路 128GB (第 4 代) 太空灰色 (整修品)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 27500,
+      "price_formatted": "NT$27,500",
+      "url": "https://www.apple.com/tw/shop/product/fnyc3ta/a/11-%E5%90%8B-iPad-Pro-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF-128GB-%E7%AC%AC-4-%E4%BB%A3-%E5%A4%AA%E7%A9%BA%E7%81%B0%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05aa3VnS2I4VXhNcU9FdDFSOGRkWUtRWGxjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1yOE1Rek11ODVHL0tJTDlEYTNsTjlB&traceId=1",
+      "specs": {
+        "model": "iPad Pro 11 吋",
+        "screen_size": "11 吋",
+        "capacity": "128GB",
+        "color": "太空灰色",
+        "year": "2022"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 27500
+        }
+      ]
+    },
+    {
+      "part_number": "FNYF3TA/A",
+      "title": "11 吋 iPad Pro Wi-Fi + 行動網路 256GB (第 4 代) 銀色 (整修品)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 30500,
+      "price_formatted": "NT$30,500",
+      "url": "https://www.apple.com/tw/shop/product/fnyf3ta/a/11-%E5%90%8B-iPad-Pro-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF-256GB-%E7%AC%AC-4-%E4%BB%A3-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-silver-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05abStWbkZXYW40bTlXNldlNm5YZnFVbXlOQTJvU0pKNDJ3ZVZKb1I1WkdNczUyTGQvczVjTzVnd1B6UVQwaE1kY2g1U3ZGSWs2K2p6U1NkQWJBV2Y2N2ZkN3NJb0NhTEoxU00xK1pHNnlBTU9R&traceId=1",
+      "specs": {
+        "model": "iPad Pro 11 吋",
+        "screen_size": "11 吋",
+        "capacity": "256GB",
+        "color": "銀色",
+        "year": "2022"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 30500
+        }
+      ]
+    },
+    {
+      "part_number": "FNYE3TA/A",
+      "title": "11 吋 iPad Pro Wi-Fi + 行動網路 256GB (第 4 代) 太空灰色 (整修品)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 30500,
+      "price_formatted": "NT$30,500",
+      "url": "https://www.apple.com/tw/shop/product/fnye3ta/a/11-%E5%90%8B-iPad-Pro-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF-256GB-%E7%AC%AC-4-%E4%BB%A3-%E5%A4%AA%E7%A9%BA%E7%81%B0%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-4th-gen-cell-spacegray-202409?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnbzYxOUtRekdaeXUzbkxsNHRXV05aa3VnS2I4VXhNcU9FdDFSOGRkWUtRWGxjKzZ6a01yWmdXSWN1OEdwV25GOWlNS0N1dUh5SXR4TktnWkdHa2NuSVFNbUdRdE1uMDRuenRkQUVjOURmMm1yOE1Rek11ODVHL0tJTDlEYTNsTjlB&traceId=1",
+      "specs": {
+        "model": "iPad Pro 11 吋",
+        "screen_size": "11 吋",
+        "capacity": "256GB",
+        "color": "太空灰色",
+        "year": "2022"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 30500
+        }
+      ]
+    },
+    {
+      "part_number": "FVW23TA/A",
+      "title": "11 吋 iPad Pro (M4) Wi-Fi + 行動網路機型 256GB 配備標準玻璃 - 銀色 (整修品)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 36100,
+      "price_formatted": "NT$36,100",
+      "url": "https://www.apple.com/tw/shop/product/fvw23ta/a/11-%E5%90%8B-iPad-Pro-M4-Wi-Fi-%E8%A1%8C%E5%8B%95%E7%B6%B2%E8%B7%AF%E6%A9%9F%E5%9E%8B-256GB-%E9%85%8D%E5%82%99%E6%A8%99%E6%BA%96%E7%8E%BB%E7%92%83-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-ipad-pro-11inch-8th-gen-cell-silver-202512?wid=800&hei=800&fmt=webp&qlt=90&.v=NlFPcjRNNHN6R2NSYmRWVHhzR3RnZ1BzM2NoSStnaEVwdnU1bDBYU2xaTVUxZmhhY0IxN2o3REl6bDRGV3FYbUdISFp6MzIza09rK2dlcTFuK1R5MTUyTGQvczVjTzVnd1B6UVQwaE1kY2lmdGJqcjU0TEpZZzNUdFFUcDJEZDA0S3lKM1JTQnF5dlhLQzZYMG93dGpn&traceId=1",
+      "specs": {
+        "model": "iPad Pro 11 吋",
+        "screen_size": "11 吋",
+        "capacity": "256GB",
+        "color": "銀色",
+        "year": "2024"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 36100
+        }
+      ]
+    },
+    {
+      "part_number": "FN893TA/A",
+      "title": "Apple TV 4K 128GB (第 3 代) Wi-Fi+乙太網路 (整修品)",
+      "category": "appletv",
+      "category_label": "Apple TV",
+      "price": 7200,
+      "price_formatted": "NT$7,200",
+      "url": "https://www.apple.com/tw/shop/product/fn893ta/a/apple-tv-4k-128gb-%E7%AC%AC-3-%E4%BB%A3-wi-fi%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF-%E6%95%B4%E4%BF%AE%E5%93%81",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-apple-tv-4k-ethernet-2022?wid=800&hei=800&fmt=webp&qlt=90&.v=Q1VVSThUT1l1U1JCNXhQbkRWSytWeVZnL2I4Q1ZCc1JnalJNbHYxbW5RcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3EvL290ekVGaVdrV0ZKT3FIVUFwYmdVRk5BYjU4dkMrYjBKSjFqVXFOVGg&traceId=1",
+      "specs": {
+        "model": "Apple TV 4K"
+      },
+      "shipping": "24 小時內",
+      "first_seen": "2026-12-12T23:18:13+08:00",
+      "last_seen": "2026-12-12T23:18:13+08:00",
+      "is_new": true,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:18:13+08:00",
+          "price": 7200
+        }
+      ]
+    }
+  ],
+  "recently_sold_out": [],
+  "history": [
+    {
+      "timestamp": "2026-12-12T23:18:13+08:00",
+      "total": 39,
+      "categories": {
+        "mac": 34,
+        "ipad": 4,
+        "appletv": 1,
+        "accessories": 0,
+        "homepod": 0
+      }
+    }
+  ]
+}

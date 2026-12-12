@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple 台灣官方整修品即時追蹤 | Apple Refurbished Tracker</title>
+  <meta name="description" content="自動追蹤 Apple 台灣官方認證整修品（福利品）庫存、規格與價格變動，定時更新並提供快速篩選。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"></span>
+        <div>
+          <h1>Apple 台灣整修品追蹤</h1>
+          <p class="subtitle">Apple Certified Refurbished · Taiwan Store</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <span class="update-pill" id="updatedAt">載入中...</span>
+        <a class="official-link" href="https://www.apple.com/tw/shop/refurbished" target="_blank" rel="noopener noreferrer">
+          前往 Apple 官網 ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Summary KPIs -->
+    <section class="stats-grid" aria-label="庫存摘要">
+      <div class="stat-card">
+        <span class="stat-label">目前上架總數</span>
+        <strong class="stat-value" id="statTotal">-</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">本次新上架</span>
+        <strong class="stat-value accent" id="statNew">-</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">最低入手價</span>
+        <strong class="stat-value" id="statMinPrice">-</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">近期售完 / 下架</span>
+        <strong class="stat-value muted" id="statSoldOut">-</strong>
+      </div>
+    </section>
+
+    <!-- Category Tabs -->
+    <nav class="category-bar" id="categoryTabs" aria-label="產品分類"></nav>
+
+    <!-- Search & Filters -->
+    <section class="controls-bar" aria-label="搜尋與篩選">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd" />
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="搜尋機型、晶片、記憶體、型號 (例：MacBook Pro、M4、16GB、FHFF4)..."
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="filter-group">
+        <select id="modelFilter" aria-label="篩選機型">
+          <option value="all">所有機型</option>
+        </select>
+        <select id="memoryFilter" aria-label="篩選記憶體">
+          <option value="all">所有記憶體</option>
+        </select>
+        <select id="capacityFilter" aria-label="篩選儲存空間">
+          <option value="all">所有容量</option>
+        </select>
+        <select id="sortSelect" aria-label="排序方式">
+          <option value="default">預設排序</option>
+          <option value="price-asc">價格：由低到高</option>
+          <option value="price-desc">價格：由高到低</option>
+          <option value="newest">最新上架優先</option>
+        </select>
+        <label class="toggle-chip">
+          <input type="checkbox" id="newOnlyToggle" />
+          <span>只看新上架</span>
+        </label>
+      </div>
+    </section>
+
+    <div class="result-bar">
+      <span id="resultCount">顯示 0 項產品</span>
+      <button type="button" class="reset-btn" id="resetFiltersBtn" hidden>清除篩選</button>
+    </div>
+
+    <!-- Product Grid -->
+    <section class="product-grid" id="productGrid" aria-live="polite"></section>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="emptyState" hidden>
+      <p>找不到符合條件的整修品。</p>
+      <button type="button" class="btn-secondary" id="emptyResetBtn">重設所有篩選條件</button>
+    </div>
+
+    <!-- Recently Sold Out Section -->
+    <section class="soldout-section" id="soldOutSection" hidden>
+      <div class="section-header">
+        <h2>近期售完 / 下架記錄</h2>
+        <span class="section-hint">過去 14 天內曾出現但目前無庫存的項目</span>
+      </div>
+      <div class="soldout-list" id="soldOutList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>資料來源：<a href="https://www.apple.com/tw/shop/refurbished" target="_blank" rel="noopener noreferrer">Apple 台灣官方整修品商店</a> · 每小時透過 GitHub Actions 自動同步</p>
+      <p class="disclaimer">本頁面僅供價格與庫存追蹤參考，實際價格與供貨狀況以 Apple 官網結帳頁面為準。</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
