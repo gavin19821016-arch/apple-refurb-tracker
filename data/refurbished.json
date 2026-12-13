@@ -16,6 +16,16 @@
       "id": "friday",
       "label": "friDay 購物",
       "count": 52
+    },
+    {
+      "id": "studioa",
+      "label": "STUDIO A",
+      "count": 0
+    },
+    {
+      "id": "dataexpress",
+      "label": "德誼數位",
+      "count": 0
     }
   ],
   "categories": [

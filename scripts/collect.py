@@ -25,6 +25,8 @@ SOURCE_LABELS = {
     "apple_tw": "Apple 台灣官網",
     "pchome": "PChome 24h",
     "friday": "friDay 購物",
+    "studioa": "STUDIO A",
+    "dataexpress": "德誼數位",
 }
 
 CATEGORY_LABELS = {
@@ -435,6 +437,146 @@ def collect_friday() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
+# Source 4: STUDIO A (SA認證福利機)
+# ---------------------------------------------------------------------------
+def collect_studioa() -> list[dict[str, Any]]:
+    urls = [
+        "https://www.studioa.com.tw/backend/api/web/product-shelf-web/web-list"
+        "?maxResultCount=50&productShelfWebListSearchOrder=1&productShoppingTypes=4&skipCount=0",
+        "https://www.studioa.com.tw/backend/api/web/product-shelf-web/web-list"
+        "?maxResultCount=50&productShelfWebListSearchOrder=1&searchName=%E7%A6%8F%E5%88%A9&skipCount=0",
+    ]
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for url in urls:
+        try:
+            raw = fetch_text(url)
+            if not raw:
+                continue
+            data = json.loads(raw)
+        except Exception:
+            continue
+
+        prods = ((data.get("data") or {}).get("items")) or []
+        for prod in prods:
+            pid = str(prod.get("id") or prod.get("slug") or "")
+            if not pid or pid in seen:
+                continue
+            title = clean_text(prod.get("name") or prod.get("title") or "")
+            if not title:
+                continue
+            # If fetched via shoppingType=4 (SA認證福利機), accept Apple devices directly
+            is_welfare_type = "productShoppingTypes=4" in url
+            if is_welfare_type:
+                if not any(k in title.lower() for k in APPLE_DEVICE_KEYWORDS):
+                    continue
+            elif not is_valid_third_party_apple_refurb(title):
+                continue
+
+            price_raw = prod.get("discountPrice") or prod.get("price") or 0
+            try:
+                price_val = int(round(float(price_raw)))
+            except (TypeError, ValueError):
+                price_val = 0
+            if price_val <= 0:
+                continue
+
+            seen.add(pid)
+            cat = infer_category(title)
+            slug = prod.get("slug") or pid
+
+            items.append(
+                {
+                    "id": f"studioa:{pid}",
+                    "part_number": str(prod.get("sku") or pid)[:24],
+                    "source": "studioa",
+                    "source_label": SOURCE_LABELS["studioa"],
+                    "title": title,
+                    "category": cat,
+                    "category_label": CATEGORY_LABELS.get(cat, "配件"),
+                    "price": price_val,
+                    "price_formatted": f"NT${price_val:,}",
+                    "url": f"https://www.studioa.com.tw/products/{slug}",
+                    "image": prod.get("imageUrl") or prod.get("image") or "",
+                    "specs": infer_specs_from_title(title),
+                    "badge": "SA認證福利機",
+                }
+            )
+    return items
+
+
+# ---------------------------------------------------------------------------
+# Source 5: 德誼數位 Data Express
+# ---------------------------------------------------------------------------
+def collect_dataexpress() -> list[dict[str, Any]]:
+    queries = ["福利品", "展示機", "整新品"]
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for q in queries:
+        url = f"https://deshop.dataexpress.com.tw/products?query={urllib.parse.quote(q)}"
+        try:
+            html = fetch_text(url)
+            if not html:
+                continue
+        except Exception:
+            continue
+
+        # Shopline renders product cards with link + title + price
+        card_pattern = re.compile(
+            r'<a[^>]+href="(https://deshop\.dataexpress\.com\.tw/products/[^"]+)"[^>]*>.*?</a>',
+            re.S,
+        )
+        for m in card_pattern.finditer(html):
+            block = m.group(0)
+            prod_url = m.group(1)
+            title_m = re.search(r'class="[^"]*title[^"]*"[^>]*>([^<]+)<', block)
+            if not title_m:
+                continue
+            title = clean_text(title_m.group(1))
+            if not is_valid_third_party_apple_refurb(title):
+                continue
+
+            price_m = re.search(r"NT\$\s*([\d,]+)", block)
+            if not price_m:
+                continue
+            try:
+                price_val = int(price_m.group(1).replace(",", ""))
+            except ValueError:
+                continue
+            if price_val <= 0:
+                continue
+
+            slug = prod_url.rstrip("/").split("/")[-1]
+            if slug in seen:
+                continue
+            seen.add(slug)
+
+            img_m = re.search(r'(?:data-src|src)="(https://shoplineimg\.com/[^"]+)"', block)
+            cat = infer_category(title)
+
+            items.append(
+                {
+                    "id": f"dataexpress:{slug}",
+                    "part_number": slug[:24],
+                    "source": "dataexpress",
+                    "source_label": SOURCE_LABELS["dataexpress"],
+                    "title": title,
+                    "category": cat,
+                    "category_label": CATEGORY_LABELS.get(cat, "配件"),
+                    "price": price_val,
+                    "price_formatted": f"NT${price_val:,}",
+                    "url": prod_url,
+                    "image": img_m.group(1) if img_m else "",
+                    "specs": infer_specs_from_title(title),
+                    "badge": "門市福利品",
+                }
+            )
+    return items
+
+
+# ---------------------------------------------------------------------------
 # Main merge & history tracking
 # ---------------------------------------------------------------------------
 def collect() -> dict[str, Any]:
@@ -474,6 +616,8 @@ def collect() -> dict[str, Any]:
         ("apple_tw", collect_apple_tw),
         ("pchome", collect_pchome),
         ("friday", collect_friday),
+        ("studioa", collect_studioa),
+        ("dataexpress", collect_dataexpress),
     ]:
         try:
             fetched = fn()
