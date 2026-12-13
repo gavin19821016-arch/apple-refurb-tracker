@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import argparse
 import base64
 import json
 import re
@@ -27,6 +28,7 @@ SOURCE_LABELS = {
     "friday": "friDay 購物",
     "studioa": "STUDIO A",
     "dataexpress": "德誼數位",
+    "momo": "momo 購物網",
 }
 
 CATEGORY_LABELS = {
@@ -577,9 +579,101 @@ def collect_dataexpress() -> list[dict[str, Any]]:
 
 
 # ---------------------------------------------------------------------------
+# Source 6: momo 購物網 (Runs on Taiwan residential / self-hosted runner)
+# ---------------------------------------------------------------------------
+def collect_momo() -> list[dict[str, Any]] | None:
+    """Return momo items, or None if blocked (e.g. HTTP 403 on cloud IP)."""
+    queries = ["Apple 福利品", "iPhone 福利品", "MacBook 福利品", "iPad 福利品"]
+    momo_headers = {
+        "Origin": "https://www.momoshop.com.tw",
+        "Referer": "https://www.momoshop.com.tw/",
+        "User-Agent": USER_AGENT,
+        "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+    }
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    for kw in queries:
+        payload = {
+            "host": "momoshop",
+            "flag": "searchEngine",
+            "data": {
+                "searchValue": kw,
+                "curPage": "1",
+                "priceS": "0",
+                "priceE": "9999999",
+                "searchType": "1",
+                "reduce": "N",
+                "cateCode": "",
+                "isBrandCategory": "N",
+                "serviceCode": "MT01",
+            },
+        }
+        try:
+            res = post_json(
+                "https://apisearch.momoshop.com.tw/momoSearchCloud/moec/textSearch",
+                payload,
+                momo_headers,
+            )
+        except urllib.error.HTTPError as exc:
+            if exc.code == 403:
+                print("[momo] HTTP 403 (cloud IP blocked); skipping momo on this host.")
+                return None
+            continue
+        except Exception:
+            continue
+
+        goods_list = (
+            ((res.get("rtnData") or {}).get("searchResult") or {}).get("rtnGoodsData")
+            or []
+        )
+        for prod in goods_list:
+            gcode = str(prod.get("goodsCode") or "").strip()
+            if not gcode or gcode in seen:
+                continue
+            title = clean_text(prod.get("goodsName") or "")
+            if not is_valid_third_party_apple_refurb(title):
+                continue
+
+            raw_price = prod.get("SALE_PRICE") or prod.get("goodsPrice") or "0"
+            price_digits = re.sub(r"[^\d]", "", str(raw_price))
+            try:
+                price_val = int(price_digits) if price_digits else 0
+            except ValueError:
+                price_val = 0
+            if price_val <= 0:
+                continue
+
+            seen.add(gcode)
+            cat = infer_category(title)
+            img = prod.get("imgUrl") or ""
+            if img.startswith("//"):
+                img = f"https:{img}"
+
+            items.append(
+                {
+                    "id": f"momo:{gcode}",
+                    "part_number": gcode,
+                    "source": "momo",
+                    "source_label": SOURCE_LABELS["momo"],
+                    "title": title,
+                    "category": cat,
+                    "category_label": CATEGORY_LABELS.get(cat, "配件"),
+                    "price": price_val,
+                    "price_formatted": f"NT${price_val:,}",
+                    "url": f"https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code={gcode}",
+                    "image": img,
+                    "specs": infer_specs_from_title(title),
+                    "badge": "賣場福利品",
+                }
+            )
+    return items
+
+
+# ---------------------------------------------------------------------------
 # Main merge & history tracking
 # ---------------------------------------------------------------------------
-def collect() -> dict[str, Any]:
+def collect(only_sources: set[str] | None = None) -> dict[str, Any]:
     now = datetime.now(TZ_TAIPEI)
     now_iso = now.isoformat(timespec="seconds")
 
@@ -612,20 +706,40 @@ def collect() -> dict[str, Any]:
     raw_items: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
 
-    for src_id, fn in [
+    collectors = [
         ("apple_tw", collect_apple_tw),
         ("pchome", collect_pchome),
         ("friday", collect_friday),
         ("studioa", collect_studioa),
         ("dataexpress", collect_dataexpress),
-    ]:
+        ("momo", collect_momo),
+    ]
+
+    for src_id, fn in collectors:
+        if only_sources is not None and src_id not in only_sources:
+            preserved = [
+                item for item in previous_items.values() if item.get("source") == src_id
+            ]
+            source_counts[src_id] = len(preserved)
+            raw_items.extend(preserved)
+            continue
+
         try:
             fetched = fn()
         except Exception as exc:
             print(f"[{src_id}] error: {exc}")
-            fetched = []
-        source_counts[src_id] = len(fetched)
-        raw_items.extend(fetched)
+            fetched = None
+
+        if fetched is None:
+            # Blocked or transient error: preserve existing items for this source
+            preserved = [
+                item for item in previous_items.values() if item.get("source") == src_id
+            ]
+            source_counts[src_id] = len(preserved)
+            raw_items.extend(preserved)
+        else:
+            source_counts[src_id] = len(fetched)
+            raw_items.extend(fetched)
 
     current_items: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
@@ -723,4 +837,11 @@ def collect() -> dict[str, Any]:
 
 
 if __name__ == "__main__":
-    collect()
+    parser = argparse.ArgumentParser(description="Collect Apple refurbished products.")
+    parser.add_argument(
+        "--only",
+        help="Comma-separated source IDs to update (e.g. momo). Other sources are preserved.",
+    )
+    args = parser.parse_args()
+    only = {s.strip() for s in args.only.split(",") if s.strip()} if args.only else None
+    collect(only_sources=only)

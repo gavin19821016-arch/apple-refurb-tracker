@@ -1,0 +1,32 @@
+name: Collect momo (Self-Hosted Taiwan Runner)
+
+on:
+  schedule:
+    - cron: "25 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-momo:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Collect momo Apple refurbished products
+        run: python3 scripts/collect.py --only momo
+
+      - name: Commit updated momo data if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ docs/data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/refurbished.json docs/data/refurbished.json
+            git commit -m "chore: update momo refurbished inventory"
+            git pull --rebase -X ours origin main
+            git push origin HEAD:main
+          else
+            echo "No momo inventory changes detected."
+          fi

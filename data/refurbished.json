@@ -10,7 +10,7 @@
     {
       "id": "pchome",
       "label": "PChome 24h",
-      "count": 88
+      "count": 99
     },
     {
       "id": "friday",
@@ -25,6 +25,11 @@
     {
       "id": "dataexpress",
       "label": "德誼數位",
+      "count": 0
+    },
+    {
+      "id": "momo",
+      "label": "momo 購物網",
       "count": 0
     }
   ],
@@ -42,7 +47,7 @@
     {
       "id": "iphone",
       "label": "iPhone",
-      "count": 91
+      "count": 102
     },
     {
       "id": "watch",
@@ -1267,6 +1272,438 @@
       ]
     },
     {
+      "id": "pchome:DYAJDQ-A900JSGNK",
+      "part_number": "DYAJDQ-A900JSGNK",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 (128G) 藍色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 13500,
+      "price_formatted": "NT$13,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDQ-A900JSGNK",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDQA900JSGNK/000001_1796020615.jpg",
+      "specs": {
+        "model": "iPhone 15",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 13500
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKE-A900KPJAX",
+      "part_number": "DYAJKE-A900KPJAX",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 12 (128G) 黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 5700,
+      "price_formatted": "NT$5,700",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKE-A900KPJAX",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKEA900KPJAX/000001_1796266506.jpg",
+      "specs": {
+        "model": "iPhone 12",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 5700
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2S-A900KPQZZ",
+      "part_number": "DYAJ2S-A900KPQZZ",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro (1T) 金色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 19900,
+      "price_formatted": "NT$19,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2S-A900KPQZZ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2SA900KPQZZ/000001_1794967851.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro",
+        "capacity": "1TB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 19900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2S-A900KQNFB",
+      "part_number": "DYAJ2S-A900KQNFB",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro (128G) 金色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 13100,
+      "price_formatted": "NT$13,100",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2S-A900KQNFB",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2SA900KQNFB/000001_1795504447.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 13100
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNA-A900KJH35",
+      "part_number": "DYAJNA-A900KJH35",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (256G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 34345,
+      "price_formatted": "NT$34,345",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KJH35",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KJH35/000001_1791277814.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 34345
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJJ1-A900C8JHN",
+      "part_number": "DYAJJ1-A900C8JHN",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 12 256GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 16900,
+      "price_formatted": "NT$16,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJJ1-A900C8JHN",
+      "image": "https://cs-a.ecimg.tw/items/DYAJJ1A900C8JHN/000001_1791953622.jpg",
+      "specs": {
+        "model": "iPhone 12",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 16900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJMK-A900IGZF3",
+      "part_number": "DYAJMK-A900IGZF3",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 Plus 256GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 26490,
+      "price_formatted": "NT$26,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900IGZF3",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900IGZF3/000001_1788424813.jpg",
+      "specs": {
+        "model": "iPhone 16 Plus",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 26490
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2S-A900KPKJ7",
+      "part_number": "DYAJ2S-A900KPKJ7",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro (128G) 太空黑",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 14100,
+      "price_formatted": "NT$14,100",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2S-A900KPKJ7",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2SA900KPKJ7/000001_1794900547.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 14100
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJJY-A900K2WDS",
+      "part_number": "DYAJJY-A900K2WDS",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro Max (256G) 金色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 18900,
+      "price_formatted": "NT$18,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJJY-A900K2WDS",
+      "image": "https://cs-a.ecimg.tw/items/DYAJJYA900K2WDS/000001_1780649573.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 18900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNC-A900KSCIB",
+      "part_number": "DYAJNC-A900KSCIB",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro Max (256G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 36900,
+      "price_formatted": "NT$36,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNC-A900KSCIB",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNCA900KSCIB/000001_1796271448.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 36900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNC-A900KQNSE",
+      "part_number": "DYAJNC-A900KQNSE",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro Max (512G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 42345,
+      "price_formatted": "NT$42,345",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNC-A900KQNSE",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNCA900KQNSE/000001_1795507457.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 42345
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJMJ-A900JQ61B",
+      "part_number": "DYAJMJ-A900JQ61B",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 256GB 綠",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 22800,
+      "price_formatted": "NT$22,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900JQ61B",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900JQ61B/000001_1770714862.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 22800
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJDS-A900KRBLG",
+      "part_number": "DYAJDS-A900KRBLG",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 11 Pro Max (64G) 夜幕綠",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 6700,
+      "price_formatted": "NT$6,700",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDS-A900KRBLG",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDSA900KRBLG/000001_1796018333.jpg",
+      "specs": {
+        "model": "iPhone 11 Pro Max",
+        "capacity": "64GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 6700
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2S-A900KQNGV",
+      "part_number": "DYAJ2S-A900KQNGV",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro (128G) 深紫色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 13100,
+      "price_formatted": "NT$13,100",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2S-A900KQNGV",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2SA900KQNGV/000001_1795504809.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 13100
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJJY-A900JZRRH",
+      "part_number": "DYAJJY-A900JZRRH",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro Max (256G) 太空黑",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 17900,
+      "price_formatted": "NT$17,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJJY-A900JZRRH",
+      "image": "https://cs-a.ecimg.tw/items/DYAJJYA900JZRRH/000001_1778234324.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 17900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNA-A900KAGIZ",
+      "part_number": "DYAJNA-A900KAGIZ",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (256G) 藏藍色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 33945,
+      "price_formatted": "NT$33,945",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KAGIZ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KAGIZ/000001_1785477637.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 33945
+        }
+      ]
+    },
+    {
       "id": "pchome:DYAJMV-A900JOIY2",
       "part_number": "DYAJMV-A900JOIY2",
       "source": "pchome",
@@ -1291,20 +1728,20 @@
       ]
     },
     {
-      "id": "pchome:DYAJNA-A900KPTJS",
-      "part_number": "DYAJNA-A900KPTJS",
+      "id": "pchome:DYAJJY-A900KD00N",
+      "part_number": "DYAJJY-A900KD00N",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 福利品】Apple iPhone 17 (512G) 黑色",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro Max (256G) 深紫色",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 33500,
-      "price_formatted": "NT$33,500",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KPTJS",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KPTJS/000001_1794992906.jpg",
+      "price": 18900,
+      "price_formatted": "NT$18,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJJY-A900KD00N",
+      "image": "https://cs-a.ecimg.tw/items/DYAJJYA900KD00N/000001_1787285889.jpg",
       "specs": {
-        "model": "iPhone 17",
-        "capacity": "512GB"
+        "model": "iPhone 14 Pro Max",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-13T10:27:01+08:00",
@@ -1312,25 +1749,25 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 33500
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 18900
         }
       ]
     },
     {
-      "id": "pchome:DYAJ03-A900JPHU1",
-      "part_number": "DYAJ03-A900JPHU1",
+      "id": "pchome:DYAJ21-A900JJBMX",
+      "part_number": "DYAJ21-A900JJBMX",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 14 (128G) 紫色",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 13 Pro Max (128G)",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 9600,
-      "price_formatted": "NT$9,600",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ03-A900JPHU1",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ03A900JPHU1/000001_1789710217.jpg",
+      "price": 13600,
+      "price_formatted": "NT$13,600",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ21-A900JJBMX",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ21A900JJBMX/000001_1794894669.jpg",
       "specs": {
-        "model": "iPhone 14",
+        "model": "iPhone 13 Pro Max",
         "capacity": "128GB"
       },
       "badge": "賣場福利品",
@@ -1339,17 +1776,17 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 9600
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 13600
         }
       ]
     },
     {
-      "id": "pchome:DYAJNP-A900KPT0S",
-      "part_number": "DYAJNP-A900KPT0S",
+      "id": "pchome:DYAJ2J-A900KQM5A",
+      "part_number": "DYAJ2J-A900KQM5A",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 15 (256G) 黑色",
+      "title": "Apple 蘋果 iPhone 17 Pro (256G) 銀色【S++福利品】",
       "category": "iphone",
       "category_label": "iPhone",
       "price": 14900,
@@ -1500,23 +1937,23 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 34900
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 36490
         }
       ]
     },
     {
-      "id": "pchome:DYAJNP-A900KN296",
-      "part_number": "DYAJNP-A900KN296",
+      "id": "pchome:DYAJDO-A900JOV1H",
+      "part_number": "DYAJDO-A900JOV1H",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 15 (128G)-粉色",
+      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 15 128GB 綠色",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 16990,
-      "price_formatted": "NT$16,990",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNP-A900KN296",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNPA900KN296/000001_1796869263.jpg",
+      "price": 15900,
+      "price_formatted": "NT$15,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDO-A900JOV1H",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDOA900JOV1H/000001_1769740575.jpg",
       "specs": {
         "model": "iPhone 15",
         "capacity": "128GB"
@@ -1527,24 +1964,25 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 16990
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 15900
         }
       ]
     },
     {
-      "id": "pchome:DYAJNB-A900KHRBD",
-      "part_number": "DYAJNB-A900KHRBD",
+      "id": "pchome:DYAJ21-A900H2D9X",
+      "part_number": "DYAJ21-A900H2D9X",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 福利品 iPhone Air 256GB 天藍",
+      "title": "Apple 蘋果 【A級福利品】iPhone 13 Pro (256G)",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 28168,
-      "price_formatted": "NT$28,168",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KHRBD",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KHRBD/000001_1791276368.jpg",
+      "price": 11990,
+      "price_formatted": "NT$11,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ21-A900H2D9X",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ21A900H2D9X/000001_1739496721.jpg",
       "specs": {
+        "model": "iPhone 13 Pro",
         "capacity": "256GB"
       },
       "badge": "賣場福利品",
@@ -1553,17 +1991,17 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 28168
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 11990
         }
       ]
     },
     {
-      "id": "pchome:DYAJMK-A900JBG0L",
-      "part_number": "DYAJMK-A900JBG0L",
+      "id": "pchome:DYAJNC-A900KBM6Y",
+      "part_number": "DYAJNC-A900KBM6Y",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 16 Plus 256GB",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 Pro Max 512GB 銀",
       "category": "iphone",
       "category_label": "iPhone",
       "price": 25990,
@@ -1769,8 +2207,222 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 44345
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 43800
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900KBABH",
+      "part_number": "DYAJNB-A900KBABH",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone Air 256GB 天藍",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27300,
+      "price_formatted": "NT$27,300",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KBABH",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KBABH/000001_1786936400.jpg",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 27300
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJML-A900KSCFT",
+      "part_number": "DYAJML-A900KSCFT",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (128G) 白色鈦金屬",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 22900,
+      "price_formatted": "NT$22,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900KSCFT",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900KSCFT/000001_1796270148.jpg",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 22900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJML-A900JQLVX",
+      "part_number": "DYAJML-A900JQLVX",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256G) 黑色鈦金屬",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25500,
+      "price_formatted": "NT$25,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900JQLVX",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900JQLVX/000001_1792653664.jpg",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 25500
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNN-A900KSCBF",
+      "part_number": "DYAJNN-A900KSCBF",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 Pro (128G) 原色鈦金屬",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 17000,
+      "price_formatted": "NT$17,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNN-A900KSCBF",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNNA900KSCBF/000001_1796268280.jpg",
+      "specs": {
+        "model": "iPhone 15 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 17000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJDP-A900KSBYY",
+      "part_number": "DYAJDP-A900KSBYY",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【S+級福利品】iPhone 18 Pro 1TB 黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 59900,
+      "price_formatted": "NT$59,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDP-A900KSBYY",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDPA900KSBYY/000001_1796263556.jpg",
+      "specs": {
+        "model": "iPhone 18 Pro",
+        "capacity": "1TB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 59900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900KBABT",
+      "part_number": "DYAJNB-A900KBABT",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone Air 256GB 太空黑",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27300,
+      "price_formatted": "NT$27,300",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KBABT",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KBABT/000001_1786936347.jpg",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 27300
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJMK-A900JHOGF",
+      "part_number": "DYAJMK-A900JHOGF",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 Plus 128GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 22800,
+      "price_formatted": "NT$22,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900JHOGF",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900JHOGF/000001_1764044894.jpg",
+      "specs": {
+        "model": "iPhone 16 Plus",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 22800
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2J-A900KONO9",
+      "part_number": "DYAJ2J-A900KONO9",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【S+級福利品】iPhone 18 Pro 256GB 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 42200,
+      "price_formatted": "NT$42,200",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KONO9",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KONO9/000001_1794293814.jpg",
+      "specs": {
+        "model": "iPhone 18 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 42200
         }
       ]
     },
@@ -1829,20 +2481,20 @@
       ]
     },
     {
-      "id": "pchome:DYAJKO-A900KDAVB",
-      "part_number": "DYAJKO-A900KDAVB",
+      "id": "pchome:DYAJNP-A900KPT0S",
+      "part_number": "DYAJNP-A900KPT0S",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad 9 64G LTE｜180天保固",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 8000,
-      "price_formatted": "NT$8,000",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KDAVB",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KDAVB/000001_1787565345.png",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 (256G) 黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 14900,
+      "price_formatted": "NT$14,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNP-A900KPT0S",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNPA900KPT0S/000001_1794990299.jpg",
       "specs": {
-        "model": "iPad",
-        "capacity": "64GB"
+        "model": "iPhone 15",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -1851,13 +2503,13 @@
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 8000
+          "price": 14900
         }
       ]
     },
     {
-      "id": "pchome:DYAJKO-A900KBM5V",
-      "part_number": "DYAJKO-A900KBM5V",
+      "id": "pchome:DYAJNA-A900KSCNY",
+      "part_number": "DYAJNA-A900KSCNY",
       "source": "pchome",
       "source_label": "PChome 24h",
       "title": "Apple 蘋果 【福利品】iPad 6 128G LTE｜180天保固",
@@ -1916,10 +2568,10 @@
       "title": "Apple 蘋果 【福利品】iPhone 17 Pro Max (1TB)",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 47990,
-      "price_formatted": "NT$47,990",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNC-A900KTZHL",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNCA900KTZHL/000001_1796976774.jpg",
+      "price": 31500,
+      "price_formatted": "NT$31,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KSCNY",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KSCNY/000001_1796276132.jpg",
       "specs": {
         "model": "iPhone 17 Pro Max",
         "capacity": "1TB"
@@ -2039,22 +2691,22 @@
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 18500
+          "price": 31500
         }
       ]
     },
     {
-      "id": "pchome:DYAJML-A900JQLVQ",
-      "part_number": "DYAJML-A900JQLVQ",
+      "id": "pchome:DYAJML-A900JQLV2",
+      "part_number": "DYAJML-A900JQLV2",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256G) 原色鈦金屬",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256G) 沙漠色鈦金屬",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 25500,
-      "price_formatted": "NT$25,500",
-      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900JQLVQ",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900JQLVQ/000001_1795507190.jpg",
+      "price": 24945,
+      "price_formatted": "NT$24,945",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900JQLV2",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900JQLV2/000001_1787544512.jpg",
       "specs": {
         "model": "iPhone 16 Pro",
         "capacity": "256GB"
@@ -2065,23 +2717,23 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 25500
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 24945
         }
       ]
     },
     {
-      "id": "pchome:DYAJML-A900KAGG8",
-      "part_number": "DYAJML-A900KAGG8",
+      "id": "pchome:DYAJML-A900KAGGS",
+      "part_number": "DYAJML-A900KAGGS",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256GB) 白色鈦金屬",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256GB) 沙漠色鈦金屬",
       "category": "iphone",
       "category_label": "iPhone",
       "price": 26545,
       "price_formatted": "NT$26,545",
-      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900KAGG8",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900KAGG8/000001_1785476320.jpg",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900KAGGS",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900KAGGS/000001_1792556245.jpg",
       "specs": {
         "model": "iPhone 16 Pro",
         "capacity": "256GB"
@@ -2092,25 +2744,25 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
+          "date": "2026-12-13T12:07:00+08:00",
           "price": 26545
         }
       ]
     },
     {
-      "id": "pchome:DYAJ2J-A900K7AYP",
-      "part_number": "DYAJ2J-A900K7AYP",
+      "id": "pchome:DYAJDO-A900KBZJ8",
+      "part_number": "DYAJDO-A900KBZJ8",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【A++級福利品】iPhone 17 Pro 256GB 藏藍",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 Pro Max (256G) 白色鈦金屬",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 35000,
-      "price_formatted": "NT$35,000",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900K7AYP",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900K7AYP/000001_1783504992.jpg",
+      "price": 21900,
+      "price_formatted": "NT$21,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDO-A900KBZJ8",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDOA900KBZJ8/000001_1794969238.jpg",
       "specs": {
-        "model": "iPhone 17 Pro",
+        "model": "iPhone 15 Pro Max",
         "capacity": "256GB"
       },
       "badge": "賣場福利品",
@@ -2119,23 +2771,50 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 35000
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 21900
         }
       ]
     },
     {
-      "id": "pchome:DYAJNB-A900K3UXA",
-      "part_number": "DYAJNB-A900K3UXA",
+      "id": "pchome:DYAJDO-A900JPHVV",
+      "part_number": "DYAJDO-A900JPHVV",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【A++級福利品】iPhone Air 256GB 太空黑",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 Pro Max (256G) 原色鈦金屬",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 27900,
-      "price_formatted": "NT$27,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900K3UXA",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900K3UXA/000001_1781252867.jpg",
+      "price": 23500,
+      "price_formatted": "NT$23,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDO-A900JPHVV",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDOA900JPHVV/000001_1796267510.jpg",
+      "specs": {
+        "model": "iPhone 15 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 23500
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900KL1J7",
+      "part_number": "DYAJNB-A900KL1J7",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 福利品 iPhone Air 256GB 淺金",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 28168,
+      "price_formatted": "NT$28,168",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KL1J7",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KL1J7/000001_1792132703.jpg",
       "specs": {
         "capacity": "256GB"
       },
@@ -2145,8 +2824,8 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 27900
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 28168
         }
       ]
     },
@@ -2584,10 +3263,10 @@
       "title": "Apple 蘋果 【福利品】iPhone 16 Plus 256GB",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 26490,
-      "price_formatted": "NT$26,490",
-      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900IGZF3",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900IGZF3/000001_1788424813.jpg",
+      "price": 26990,
+      "price_formatted": "NT$26,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900JC7UA",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900JC7UA/000001_1760350462.jpg",
       "specs": {
         "model": "iPhone 16 Plus",
         "capacity": "256GB"
@@ -2598,23 +3277,208 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 26490
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 26990
         }
       ]
     },
     {
-      "id": "pchome:DYAJMK-A900JHOHM",
-      "part_number": "DYAJMK-A900JHOHM",
+      "id": "pchome:DYAJMJ-A900JQ61C",
+      "part_number": "DYAJMJ-A900JQ61C",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 Plus 256GB",
+      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 256GB 藍",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 25800,
-      "price_formatted": "NT$25,800",
-      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900JHOHM",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900JHOHM/000001_1764046686.jpg",
+      "price": 22800,
+      "price_formatted": "NT$22,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900JQ61C",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900JQ61C/000001_1770714934.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 22800
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900KI93X",
+      "part_number": "DYAJNB-A900KI93X",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone Air 512GB 雲白色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 34490,
+      "price_formatted": "NT$34,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KI93X",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KI93X/000001_1791276280.jpg",
+      "specs": {
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 34490
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNA-A900K63XV",
+      "part_number": "DYAJNA-A900K63XV",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 256GB 黑",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27000,
+      "price_formatted": "NT$27,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900K63XV",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900K63XV/000001_1782882155.jpg",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 27000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2M-A900J3ZTS",
+      "part_number": "DYAJ2M-A900J3ZTS",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256G)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 26945,
+      "price_formatted": "NT$26,945",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2M-A900J3ZTS",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2MA900J3ZTS/000001_1792556411.jpg",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 26945
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900KPTL5",
+      "part_number": "DYAJNB-A900KPTL5",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone Air (256G) 淺金色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27500,
+      "price_formatted": "NT$27,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KPTL5",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KPTL5/000001_1794993120.jpg",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 27500
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900K85PW",
+      "part_number": "DYAJNB-A900K85PW",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone Air (256G) 雲白色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25900,
+      "price_formatted": "NT$25,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900K85PW",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900K85PW/000001_1784166686.jpg",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 25900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900K7AK8",
+      "part_number": "DYAJNB-A900K7AK8",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone Air 512GB 淺金",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 31000,
+      "price_formatted": "NT$31,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900K7AK8",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900K7AK8/000001_1783502931.jpg",
+      "specs": {
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 31000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJMK-A900KNK4Y",
+      "part_number": "DYAJMK-A900KNK4Y",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 Plus (256G)-黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25990,
+      "price_formatted": "NT$25,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900KNK4Y",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900KNK4Y/000001_1796955465.jpg",
       "specs": {
         "model": "iPhone 16 Plus",
         "capacity": "256GB"
@@ -2625,26 +3489,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 25800
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 25990
         }
       ]
     },
     {
-      "id": "pchome:DYAJIS-A900KQHV6",
-      "part_number": "DYAJIS-A900KQHV6",
+      "id": "pchome:DYAJML-A900JGME7",
+      "part_number": "DYAJML-A900JGME7",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】MacBook Pro 16吋 M2 Pro 晶片,12核心 CPU,19核心 GPU,16GB 記憶體,512GB儲存裝置",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 46800,
-      "price_formatted": "NT$46,800",
-      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900KQHV6",
-      "image": "https://cs-a.ecimg.tw/items/DYAJISA900KQHV6/000001_1795425177.png",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 16 Pro 512GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 29900,
+      "price_formatted": "NT$29,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900JGME7",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900JGME7/000001_1763443134.jpg",
       "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋"
+        "model": "iPhone 16 Pro",
+        "capacity": "512GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -2652,26 +3516,26 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 46800
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 29900
         }
       ]
     },
     {
-      "id": "pchome:DYAJIS-A900K1N4L",
-      "part_number": "DYAJIS-A900K1N4L",
+      "id": "pchome:DYAJNA-A900KB6UP",
+      "part_number": "DYAJNA-A900KB6UP",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】MacBook Air 13吋 M1 晶片,8核心 CPU,7核心 GPU,8GB 記憶體,256GB儲存裝置",
-      "category": "mac",
-      "category_label": "Mac",
-      "price": 15200,
-      "price_formatted": "NT$15,200",
-      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900K1N4L",
-      "image": "https://cs-a.ecimg.tw/items/DYAJISA900K1N4L/000001_1794986583.png",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 256GB 霧藍",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 26000,
+      "price_formatted": "NT$26,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KB6UP",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KB6UP/000001_1786010547.jpg",
       "specs": {
-        "model": "MacBook Air",
-        "screen_size": "13 吋"
+        "model": "iPhone 17",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -2679,8 +3543,223 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 15200
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 26000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900K7ANK",
+      "part_number": "DYAJNB-A900K7ANK",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone Air 512GB 天藍",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 31000,
+      "price_formatted": "NT$31,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900K7ANK",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900K7ANK/000001_1783503394.jpg",
+      "specs": {
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 31000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJNB-A900KTZJ6",
+      "part_number": "DYAJNB-A900KTZJ6",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 17 Air 256GB 隨機顏色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 26990,
+      "price_formatted": "NT$26,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KTZJ6",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KTZJ6/000001_1796976931.jpg",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 26990
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJJT-A900HY43R",
+      "part_number": "DYAJJT-A900HY43R",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】 iPhone 15 Plus 256G",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 19490,
+      "price_formatted": "NT$19,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJJT-A900HY43R",
+      "image": "https://cs-a.ecimg.tw/items/DYAJJTA900HY43R/000001_1728631286.jpg",
+      "specs": {
+        "model": "iPhone 15 Plus",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 19490
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJDO-A900JHXQ5",
+      "part_number": "DYAJDO-A900JHXQ5",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 15 256GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 17990,
+      "price_formatted": "NT$17,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDO-A900JHXQ5",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDOA900JHXQ5/000001_1764221554.jpg",
+      "specs": {
+        "model": "iPhone 15",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 17990
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2J-A900KKUW1",
+      "part_number": "DYAJ2J-A900KKUW1",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (256G) 藏藍色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 33945,
+      "price_formatted": "NT$33,945",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KKUW1",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KKUW1/000001_1792047185.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 33945
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2J-A900KOOZD",
+      "part_number": "DYAJ2J-A900KOOZD",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (512G) 藏藍色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 38345,
+      "price_formatted": "NT$38,345",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KOOZD",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KOOZD/000001_1794302310.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 38345
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ2J-A900KBM6R",
+      "part_number": "DYAJ2J-A900KBM6R",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 Pro 512GB 藏藍",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 40000,
+      "price_formatted": "NT$40,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KBM6R",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KBM6R/000001_1786414599.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 40000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJ03-A900I50Q1",
+      "part_number": "DYAJ03-A900I50Q1",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A級福利品】 iPhone 14 Pro (256G)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 15490,
+      "price_formatted": "NT$15,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ03-A900I50Q1",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ03A900I50Q1/000001_1739440131.jpg",
+      "specs": {
+        "model": "iPhone 14 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 15490
         }
       ]
     },
@@ -2820,11 +3899,11 @@
       ]
     },
     {
-      "id": "pchome:DYAJIS-A900KPTSP",
-      "part_number": "DYAJIS-A900KPTSP",
+      "id": "pchome:DYAJIS-A900KRQYH",
+      "part_number": "DYAJIS-A900KRQYH",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】MacBook Air 15吋 M4 晶片,10核心 CPU,10核心 GPU, 16GB 記憶體,256GB儲存裝置",
+      "title": "Apple 蘋果 【福利品】MacBook Pro 14吋 M3 Pro 晶片,12核心 CPU,18核心 GPU,18GB 記憶體,1TB儲存裝置",
       "category": "mac",
       "category_label": "Mac",
       "price": 37700,
@@ -2923,25 +4002,25 @@
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 44500
+          "price": 47400
         }
       ]
     },
     {
-      "id": "pchome:DYAJIS-A900K2JSF",
-      "part_number": "DYAJIS-A900K2JSF",
+      "id": "pchome:DYAJIS-A900K3O1R",
+      "part_number": "DYAJIS-A900K3O1R",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】MacBook Pro 16吋 M1 Pro 晶片,10核心 CPU,16核心 GPU,16GB 記憶體,512GB儲存裝置",
+      "title": "Apple 蘋果 【福利品】MacBook Air 13吋 i5 1.1G ,8GB 記憶體,512G儲存裝置 2020",
       "category": "mac",
       "category_label": "Mac",
-      "price": 40600,
-      "price_formatted": "NT$40,600",
-      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900K2JSF",
-      "image": "https://cs-a.ecimg.tw/items/DYAJISA900K2JSF/000001_1795421718.png",
+      "price": 10800,
+      "price_formatted": "NT$10,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900K3O1R",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900K3O1R/000001_1789976703.png",
       "specs": {
-        "model": "MacBook Pro",
-        "screen_size": "16 吋"
+        "model": "MacBook Air",
+        "screen_size": "13 吋"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
@@ -2950,7 +4029,7 @@
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 40600
+          "price": 10800
         }
       ]
     },
@@ -2978,6 +4057,33 @@
         {
           "date": "2026-12-12T23:23:36+08:00",
           "price": 39700
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900JYRO9",
+      "part_number": "DYAJIS-A900JYRO9",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Pro 14吋 M1 Pro 晶片,10核心 CPU,16核心 GPU,16GB 記憶體,1TB儲存裝置 2021",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 38250,
+      "price_formatted": "NT$38,250",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900JYRO9",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900JYRO9/000001_1788506036.jpg",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 38250
         }
       ]
     },
@@ -3117,6 +4223,222 @@
       ]
     },
     {
+      "id": "pchome:DYAJIS-A900KF500",
+      "part_number": "DYAJIS-A900KF500",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Air 13吋 i5 1.6G ,8GB 記憶體,128G儲存裝置,2019",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 6900,
+      "price_formatted": "NT$6,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900KF500",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900KF500/000001_1788766451.png",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 6900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900KQHV6",
+      "part_number": "DYAJIS-A900KQHV6",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Pro 16吋 M2 Pro 晶片,12核心 CPU,19核心 GPU,16GB 記憶體,512GB儲存裝置",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 46800,
+      "price_formatted": "NT$46,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900KQHV6",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900KQHV6/000001_1795425177.png",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 46800
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900K1N4L",
+      "part_number": "DYAJIS-A900K1N4L",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Air 13吋 M1 晶片,8核心 CPU,7核心 GPU,8GB 記憶體,256GB儲存裝置",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 15200,
+      "price_formatted": "NT$15,200",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900K1N4L",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900K1N4L/000001_1794986583.png",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 15200
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900JYS6M",
+      "part_number": "DYAJIS-A900JYS6M",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Pro 14吋 M2 Pro 晶片,12核心 CPU,19核心 GPU,16GB 記憶體,1TB儲存裝置",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 44500,
+      "price_formatted": "NT$44,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900JYS6M",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900JYS6M/000001_1796113285.png",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "14 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 44500
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900K64O8",
+      "part_number": "DYAJIS-A900K64O8",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Air 13吋 M4 晶片,10核心 CPU,10核心 GPU,16GB 記憶體,512GB儲存裝置,2025",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 35500,
+      "price_formatted": "NT$35,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900K64O8",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900K64O8/000001_1795422082.png",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "13 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 35500
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900K2JSF",
+      "part_number": "DYAJIS-A900K2JSF",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Pro 16吋 M1 Pro 晶片,10核心 CPU,16核心 GPU,16GB 記憶體,512GB儲存裝置",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 40600,
+      "price_formatted": "NT$40,600",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900K2JSF",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900K2JSF/000001_1795421718.png",
+      "specs": {
+        "model": "MacBook Pro",
+        "screen_size": "16 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 40600
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900KH86L",
+      "part_number": "DYAJIS-A900KH86L",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Air 15吋 M2 晶片,8核心 CPU,10核心 GPU,16GB 記憶體,1TB儲存裝置",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 30100,
+      "price_formatted": "NT$30,100",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900KH86L",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900KH86L/000001_1789978162.png",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "15 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 30100
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJIS-A900KPTSP",
+      "part_number": "DYAJIS-A900KPTSP",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】MacBook Air 15吋 M4 晶片,10核心 CPU,10核心 GPU, 16GB 記憶體,256GB儲存裝置",
+      "category": "mac",
+      "category_label": "Mac",
+      "price": 37700,
+      "price_formatted": "NT$37,700",
+      "url": "https://24h.pchome.com.tw/prod/DYAJIS-A900KPTSP",
+      "image": "https://cs-a.ecimg.tw/items/DYAJISA900KPTSP/000001_1795421936.png",
+      "specs": {
+        "model": "MacBook Air",
+        "screen_size": "15 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 37700
+        }
+      ]
+    },
+    {
       "id": "pchome:DYAJIS-A900KKVL8",
       "part_number": "DYAJIS-A900KKVL8",
       "source": "pchome",
@@ -3171,6 +4493,87 @@
       ]
     },
     {
+      "id": "pchome:DYAJKO-A900K8T24",
+      "part_number": "DYAJKO-A900K8T24",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad 6 32G Wi-Fi｜180天保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 4300,
+      "price_formatted": "NT$4,300",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900K8T24",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900K8T24/000001_1784702856.jpg",
+      "specs": {
+        "model": "iPad"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 4300
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKP-A900K39VX",
+      "part_number": "DYAJKP-A900K39VX",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad Air7 M3(2025) 13吋 WIFI (128G)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 22890,
+      "price_formatted": "NT$22,890",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKP-A900K39VX",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKPA900K39VX/000001_1780923537.jpg",
+      "specs": {
+        "model": "iPad Air",
+        "capacity": "128GB",
+        "screen_size": "13 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 22890
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900KDAVJ",
+      "part_number": "DYAJKO-A900KDAVJ",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad Air 13 M2 128G LTE｜一年保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 21900,
+      "price_formatted": "NT$21,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KDAVJ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KDAVJ/000001_1787565418.png",
+      "specs": {
+        "model": "iPad Air",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 21900
+        }
+      ]
+    },
+    {
       "id": "pchome:DYAJKO-A900KEVKT",
       "part_number": "DYAJKO-A900KEVKT",
       "source": "pchome",
@@ -3198,20 +4601,20 @@
       ]
     },
     {
-      "id": "pchome:DYAJKO-A900KBPU4",
-      "part_number": "DYAJKO-A900KBPU4",
+      "id": "pchome:DYAJKO-A900KDLU3",
+      "part_number": "DYAJKO-A900KDLU3",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad 6 128G Wi-Fi｜180天保固",
+      "title": "Apple 蘋果 【福利品】iPad Pro 12.9 4th 1TB LTE｜一年保固",
       "category": "ipad",
       "category_label": "iPad",
-      "price": 4900,
-      "price_formatted": "NT$4,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KBPU4",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KBPU4/000001_1786430140.png",
+      "price": 26000,
+      "price_formatted": "NT$26,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KDLU3",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KDLU3/000001_1787729459.png",
       "specs": {
-        "model": "iPad",
-        "capacity": "128GB"
+        "model": "iPad Pro",
+        "capacity": "1TB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-13T10:27:01+08:00",
@@ -3219,8 +4622,36 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-13T10:27:01+08:00",
-          "price": 4900
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 26000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKS-A900KT9UR",
+      "part_number": "DYAJKS-A900KT9UR",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad Pro M4 13吋 WiFi 256GB 隨機顏色",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 48790,
+      "price_formatted": "NT$48,790",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKS-A900KT9UR",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKSA900KT9UR/000001_1796728848.jpg",
+      "specs": {
+        "model": "iPad Pro",
+        "capacity": "256GB",
+        "screen_size": "13 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 48790
         }
       ]
     },
@@ -3248,6 +4679,168 @@
         {
           "date": "2026-12-13T10:27:01+08:00",
           "price": 5600
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900KBPU4",
+      "part_number": "DYAJKO-A900KBPU4",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad 6 128G Wi-Fi｜180天保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 4900,
+      "price_formatted": "NT$4,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KBPU4",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KBPU4/000001_1786430140.png",
+      "specs": {
+        "model": "iPad",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 4900
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900JM7MT",
+      "part_number": "DYAJKO-A900JM7MT",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPad 9(2021)10.2吋 WIFI (64G) 平板電腦 (太空灰)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 8100,
+      "price_formatted": "NT$8,100",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900JM7MT",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900JM7MT/000001_1782461652.jpg",
+      "specs": {
+        "model": "iPad",
+        "capacity": "64GB",
+        "screen_size": "10.2 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 8100
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900KDAVB",
+      "part_number": "DYAJKO-A900KDAVB",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad 9 64G LTE｜180天保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 8000,
+      "price_formatted": "NT$8,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KDAVB",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KDAVB/000001_1787565345.png",
+      "specs": {
+        "model": "iPad",
+        "capacity": "64GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 8000
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900KBM5V",
+      "part_number": "DYAJKO-A900KBM5V",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad 6 128G LTE｜180天保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 5300,
+      "price_formatted": "NT$5,300",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KBM5V",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KBM5V/000001_1786357227.png",
+      "specs": {
+        "model": "iPad",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 5300
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900K8TW6",
+      "part_number": "DYAJKO-A900K8TW6",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad 6 32G LTE｜180天保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 4700,
+      "price_formatted": "NT$4,700",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900K8TW6",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900K8TW6/000001_1784710591.jpg",
+      "specs": {
+        "model": "iPad"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 4700
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900KDAVQ",
+      "part_number": "DYAJKO-A900KDAVQ",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad mini A17 Pro 128G Wi-Fi｜180天保固",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 16500,
+      "price_formatted": "NT$16,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KDAVQ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KDAVQ/000001_1794387439.png",
+      "specs": {
+        "model": "iPad mini",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 16500
         }
       ]
     },
@@ -3335,6 +4928,34 @@
       ]
     },
     {
+      "id": "pchome:DYAX1L-A900H3E2H",
+      "part_number": "DYAX1L-A900H3E2H",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad Pro 12.9吋 2017-256G-LTE版 平板電腦(贈超值配件禮)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 9180,
+      "price_formatted": "NT$9,180",
+      "url": "https://24h.pchome.com.tw/prod/DYAX1L-A900H3E2H",
+      "image": "https://cs-a.ecimg.tw/items/DYAX1LA900H3E2H/000001_1793767537.jpg",
+      "specs": {
+        "model": "iPad Pro",
+        "capacity": "256GB",
+        "screen_size": "12.9 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T12:07:00+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 9180
+        }
+      ]
+    },
+    {
       "id": "pchome:DYAJKS-A900JFXNG",
       "part_number": "DYAJKS-A900JFXNG",
       "source": "pchome",
@@ -3363,19 +4984,46 @@
       ]
     },
     {
-      "id": "pchome:DYAX1J-A900H3DTV",
-      "part_number": "DYAX1J-A900H3DTV",
+      "id": "pchome:DYAJKO-A900K3E20",
+      "part_number": "DYAJKO-A900K3E20",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad Pro 12.9吋 2017-256G-LTE版 平板電腦(贈超值配件禮)",
+      "title": "Apple 蘋果 【福利品】Apple iPad 8 (2020) (10.2吋/WIFI/32G) 太空灰",
       "category": "ipad",
       "category_label": "iPad",
-      "price": 9080,
-      "price_formatted": "NT$9,080",
-      "url": "https://24h.pchome.com.tw/prod/DYAX1J-A900H3DTV",
-      "image": "https://cs-a.ecimg.tw/items/DYAX1JA900H3DTV/000001_1796804240.jpg",
+      "price": 5400,
+      "price_formatted": "NT$5,400",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900K3E20",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900K3E20/000001_1793347897.jpg",
       "specs": {
-        "model": "iPad Pro",
+        "model": "iPad",
+        "screen_size": "10.2 吋"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 5400
+        }
+      ]
+    },
+    {
+      "id": "pchome:DYAJKO-A900KOFOC",
+      "part_number": "DYAJKO-A900KOFOC",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPad 9 10.2吋 2021-256G-LTE版 平板電腦-太空灰(贈超值配件禮)",
+      "category": "ipad",
+      "category_label": "iPad",
+      "price": 8580,
+      "price_formatted": "NT$8,580",
+      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KOFOC",
+      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KOFOC/000001_1796891550.jpg",
+      "specs": {
+        "model": "iPad",
         "capacity": "256GB",
         "screen_size": "12.9 吋"
       },
@@ -3551,17 +5199,17 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 8500
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 8580
         }
       ]
     },
     {
-      "id": "pchome:DYAJKO-A900KHKBM",
-      "part_number": "DYAJKO-A900KHKBM",
+      "id": "pchome:DYAJKP-A900KOOIV",
+      "part_number": "DYAJKP-A900KOOIV",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPad 8 (2020) (10.2吋/WIFI/128G) 金色",
+      "title": "Apple 蘋果 【福利品】iPad Air7 M3(2025) 13吋 WIFI (128G) 顏色隨機 相機前鏡頭有綠點",
       "category": "ipad",
       "category_label": "iPad",
       "price": 7300,
@@ -3633,8 +5281,8 @@
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 22290
+          "date": "2026-12-13T12:07:00+08:00",
+          "price": 21390
         }
       ]
     },
@@ -4617,6 +6265,33 @@
       ]
     },
     {
+      "id": "friday:Q52983847",
+      "part_number": "Q52983847",
+      "source": "friday",
+      "source_label": "friDay 購物",
+      "title": "【A+級福利品】Apple iPhone 16 PRO 256G 贈玻璃貼+保護套(近新/電健80以上)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25990,
+      "price_formatted": "NT$25,990",
+      "url": "https://shopping.friday.tw/ec2/product?pid=52983847",
+      "image": "https://pic.shopping.friday.tw/images/product/345/10371573/190735/10371573_0.webp",
+      "specs": {
+        "model": "iPhone 16 PRO",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T12:07:19+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:59:15+08:00",
+          "price": 25990
+        }
+      ]
+    },
+    {
       "id": "friday:Q75724429",
       "part_number": "Q75724429",
       "source": "friday",
@@ -5054,1133 +6729,1116 @@
   ],
   "recently_sold_out": [
     {
-      "id": "pchome:DYAJ7G-A900JPI34",
-      "part_number": "DYAJ7G-A900JPI34",
+      "id": "pchome:DYAJNA-A900KPTJS",
+      "part_number": "DYAJNA-A900KPTJS",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 16e (128G) 白色",
+      "title": "Apple 蘋果 福利品】Apple iPhone 17 (512G) 黑色",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 13900,
-      "price_formatted": "NT$13,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ7G-A900JPI34",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ7GA900JPI34/000001_1796021214.jpg",
+      "price": 33500,
+      "price_formatted": "NT$33,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KPTJS",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KPTJS/000001_1794992906.jpg",
       "specs": {
-        "model": "iPhone 16e",
+        "model": "iPhone 17",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 33500
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ03-A900JPHU1",
+      "part_number": "DYAJ03-A900JPHU1",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 14 (128G) 紫色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 9600,
+      "price_formatted": "NT$9,600",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ03-A900JPHU1",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ03A900JPHU1/000001_1789710217.jpg",
+      "specs": {
+        "model": "iPhone 14",
         "capacity": "128GB"
       },
       "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 9600
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ86-A900KQNEM",
+      "part_number": "DYAJ86-A900KQNEM",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 13 (256G) 星光色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 7800,
+      "price_formatted": "NT$7,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ86-A900KQNEM",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ86A900KQNEM/000001_1795512083.jpg",
+      "specs": {
+        "model": "iPhone 13",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 7800
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNO-A900KSC7J",
+      "part_number": "DYAJNO-A900KSC7J",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 Plus (256G) 黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 17300,
+      "price_formatted": "NT$17,300",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNO-A900KSC7J",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNOA900KSC7J/000001_1796267272.jpg",
+      "specs": {
+        "model": "iPhone 15 Plus",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 13900
+          "price": 17300
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJ21-A900J9G7P",
-      "part_number": "DYAJ21-A900J9G7P",
+      "id": "pchome:DYAJNB-A900KSCUD",
+      "part_number": "DYAJNB-A900KSCUD",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 13 Pro (128G)",
+      "title": "Apple 蘋果 【福利品】Apple iPhone Air (512G) 淺金色",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 10700,
-      "price_formatted": "NT$10,700",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ21-A900J9G7P",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ21A900J9G7P/000001_1791277615.jpg",
-      "specs": {
-        "model": "iPhone 13 Pro",
-        "capacity": "128GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 10700
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJNB-A900KI953",
-      "part_number": "DYAJNB-A900KI953",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone Air 512GB 雲白色",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 34490,
-      "price_formatted": "NT$34,490",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KI953",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KI953/000001_1791276242.jpg",
+      "price": 30500,
+      "price_formatted": "NT$30,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KSCUD",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KSCUD/000001_1796278071.jpg",
       "specs": {
         "capacity": "512GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 34490
+          "price": 30500
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJNA-A900KJC5G",
-      "part_number": "DYAJNA-A900KJC5G",
+      "id": "pchome:DYAJNA-A900K1NOO",
+      "part_number": "DYAJNA-A900K1NOO",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 17 6.3吋 512G 白",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (256G) 銀色",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 33368,
-      "price_formatted": "NT$33,368",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KJC5G",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KJC5G/000001_1791276731.jpg",
-      "specs": {
-        "model": "iPhone 17",
-        "capacity": "512GB",
-        "screen_size": "6.3 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 33368
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJMJ-A900JW1HA",
-      "part_number": "DYAJMJ-A900JW1HA",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 128GB 藍",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 20800,
-      "price_formatted": "NT$20,800",
-      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900JW1HA",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900JW1HA/000001_1775714136.jpg",
-      "specs": {
-        "model": "iPhone 16",
-        "capacity": "128GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 20800
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJNA-A900K63VX",
-      "part_number": "DYAJNA-A900K63VX",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【A++級福利品】iPhone 17 256GB 白",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 27000,
-      "price_formatted": "NT$27,000",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900K63VX",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900K63VX/000001_1782880796.jpg",
-      "specs": {
-        "model": "iPhone 17",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 27000
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJ21-A900KLM0U",
-      "part_number": "DYAJ21-A900KLM0U",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 13 Pro Max 128G(天峰藍)",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 12900,
-      "price_formatted": "NT$12,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ21-A900KLM0U",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ21A900KLM0U/000001_1796733497.jpg",
-      "specs": {
-        "model": "iPhone 13 Pro Max",
-        "capacity": "128GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 12900
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJMM-A900JB34V",
-      "part_number": "DYAJMM-A900JB34V",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 16 Pro Max 256GB",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 28990,
-      "price_formatted": "NT$28,990",
-      "url": "https://24h.pchome.com.tw/prod/DYAJMM-A900JB34V",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMMA900JB34V/000001_1759389118.jpg",
-      "specs": {
-        "model": "iPhone 16 Pro Max",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 28990
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJDS-A900KRBLG",
-      "part_number": "DYAJDS-A900KRBLG",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 11 Pro Max (64G) 夜幕綠",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 6700,
-      "price_formatted": "NT$6,700",
-      "url": "https://24h.pchome.com.tw/prod/DYAJDS-A900KRBLG",
-      "image": "https://cs-a.ecimg.tw/items/DYAJDSA900KRBLG/000001_1796018333.jpg",
-      "specs": {
-        "model": "iPhone 11 Pro Max",
-        "capacity": "64GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 6700
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJ2S-A900KQNGV",
-      "part_number": "DYAJ2S-A900KQNGV",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro (128G) 深紫色",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 13100,
-      "price_formatted": "NT$13,100",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ2S-A900KQNGV",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ2SA900KQNGV/000001_1795504809.jpg",
-      "specs": {
-        "model": "iPhone 14 Pro",
-        "capacity": "128GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 13100
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJJY-A900JZRRH",
-      "part_number": "DYAJJY-A900JZRRH",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro Max (256G) 太空黑",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 17900,
-      "price_formatted": "NT$17,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJJY-A900JZRRH",
-      "image": "https://cs-a.ecimg.tw/items/DYAJJYA900JZRRH/000001_1778234324.jpg",
-      "specs": {
-        "model": "iPhone 14 Pro Max",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 17900
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJNA-A900KAGIZ",
-      "part_number": "DYAJNA-A900KAGIZ",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (256G) 藏藍色",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 33945,
-      "price_formatted": "NT$33,945",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KAGIZ",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KAGIZ/000001_1785477637.jpg",
+      "price": 34900,
+      "price_formatted": "NT$34,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900K1NOO",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900K1NOO/000001_1788494189.jpg",
       "specs": {
         "model": "iPhone 17 Pro",
         "capacity": "256GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 33945
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 34900
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJMJ-A900JQ61B",
-      "part_number": "DYAJMJ-A900JQ61B",
+      "id": "pchome:DYAJNP-A900KN296",
+      "part_number": "DYAJNP-A900KN296",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 256GB 綠",
+      "title": "Apple 蘋果 【福利品】iPhone 15 (128G)-粉色",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 22800,
-      "price_formatted": "NT$22,800",
-      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900JQ61B",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900JQ61B/000001_1770714862.jpg",
-      "specs": {
-        "model": "iPhone 16",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 22800
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJ21-A900JJBMX",
-      "part_number": "DYAJ21-A900JJBMX",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 13 Pro Max (128G)",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 13600,
-      "price_formatted": "NT$13,600",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ21-A900JJBMX",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ21A900JJBMX/000001_1794894669.jpg",
-      "specs": {
-        "model": "iPhone 13 Pro Max",
-        "capacity": "128GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 13600
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJJY-A900KD00N",
-      "part_number": "DYAJJY-A900KD00N",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPhone 14 Pro Max (256G) 深紫色",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 18900,
-      "price_formatted": "NT$18,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJJY-A900KD00N",
-      "image": "https://cs-a.ecimg.tw/items/DYAJJYA900KD00N/000001_1787285889.jpg",
-      "specs": {
-        "model": "iPhone 14 Pro Max",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 18900
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJ2J-A900KBM09",
-      "part_number": "DYAJ2J-A900KBM09",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【A++級福利品】iPhone 17 Pro 256GB 銀",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 33900,
-      "price_formatted": "NT$33,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KBM09",
-      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KBM09/000001_1786355756.jpg",
-      "specs": {
-        "model": "iPhone 17 Pro",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 33900
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJDO-A900JOV1H",
-      "part_number": "DYAJDO-A900JOV1H",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 15 128GB 綠色",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 15900,
-      "price_formatted": "NT$15,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJDO-A900JOV1H",
-      "image": "https://cs-a.ecimg.tw/items/DYAJDOA900JOV1H/000001_1769740575.jpg",
+      "price": 16990,
+      "price_formatted": "NT$16,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNP-A900KN296",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNPA900KN296/000001_1796869263.jpg",
       "specs": {
         "model": "iPhone 15",
         "capacity": "128GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 15900
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 16990
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJNC-A900KBM6Y",
-      "part_number": "DYAJNC-A900KBM6Y",
+      "id": "pchome:DYAJNB-A900KHRBD",
+      "part_number": "DYAJNB-A900KHRBD",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【A++級福利品】iPhone 17 Pro Max 512GB 銀",
+      "title": "Apple 蘋果 福利品 iPhone Air 256GB 天藍",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 43800,
-      "price_formatted": "NT$43,800",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNC-A900KBM6Y",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNCA900KBM6Y/000001_1786414491.jpg",
+      "price": 28168,
+      "price_formatted": "NT$28,168",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KHRBD",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KHRBD/000001_1791276368.jpg",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 28168
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMK-A900JBG0L",
+      "part_number": "DYAJMK-A900JBG0L",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 Plus 256GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25990,
+      "price_formatted": "NT$25,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900JBG0L",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900JBG0L/000001_1759567752.jpg",
+      "specs": {
+        "model": "iPhone 16 Plus",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 25990
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNA-A900KLSNM",
+      "part_number": "DYAJNA-A900KLSNM",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro Max (256G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 38345,
+      "price_formatted": "NT$38,345",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KLSNM",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KLSNM/000001_1792561005.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 38345
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ7G-A900KSCI7",
+      "part_number": "DYAJ7G-A900KSCI7",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16e (256G) 白色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 14200,
+      "price_formatted": "NT$14,200",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ7G-A900KSCI7",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ7GA900KSCI7/000001_1796271231.jpg",
+      "specs": {
+        "model": "iPhone 16e",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 14200
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMJ-A900KNOTF",
+      "part_number": "DYAJMJ-A900KNOTF",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 (128G)-藍色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 19500,
+      "price_formatted": "NT$19,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900KNOTF",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900KNOTF/000001_1793755357.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 19500
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMJ-A900KNOSY",
+      "part_number": "DYAJMJ-A900KNOSY",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 (128G)-黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 19500,
+      "price_formatted": "NT$19,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900KNOSY",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900KNOSY/000001_1793755237.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 19500
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ03-A900KNUUV",
+      "part_number": "DYAJ03-A900KNUUV",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 14 128G(藍色)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 11450,
+      "price_formatted": "NT$11,450",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ03-A900KNUUV",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ03A900KNUUV/000001_1796732869.jpg",
+      "specs": {
+        "model": "iPhone 14",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 11450
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMJ-A900KNJXD",
+      "part_number": "DYAJMJ-A900KNJXD",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 (256G)-粉色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 23490,
+      "price_formatted": "NT$23,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900KNJXD",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900KNJXD/000001_1796957680.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 23490
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNA-A900KLSPD",
+      "part_number": "DYAJNA-A900KLSPD",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro Max (512G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 44345,
+      "price_formatted": "NT$44,345",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KLSPD",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KLSPD/000001_1792561673.jpg",
       "specs": {
         "model": "iPhone 17 Pro Max",
         "capacity": "512GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 43800
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJMJ-A900JHOFS",
-      "part_number": "DYAJMJ-A900JHOFS",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 256GB",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 23000,
-      "price_formatted": "NT$23,000",
-      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900JHOFS",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900JHOFS/000001_1764044398.jpg",
-      "specs": {
-        "model": "iPhone 16",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 23000
+          "price": 44345
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJDO-A900JHXPL",
-      "part_number": "DYAJDO-A900JHXPL",
+      "id": "pchome:DYAJNC-A900KTZHL",
+      "part_number": "DYAJNC-A900KTZHL",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 15 128GB",
+      "title": "Apple 蘋果 【福利品】iPhone 17 Pro Max (1TB)",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 16800,
-      "price_formatted": "NT$16,800",
-      "url": "https://24h.pchome.com.tw/prod/DYAJDO-A900JHXPL",
-      "image": "https://cs-a.ecimg.tw/items/DYAJDOA900JHXPL/000001_1764221232.jpg",
+      "price": 47990,
+      "price_formatted": "NT$47,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNC-A900KTZHL",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNCA900KTZHL/000001_1796976774.jpg",
       "specs": {
-        "model": "iPhone 15",
+        "model": "iPhone 17 Pro Max",
+        "capacity": "1TB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 47990
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMK-A900JBG0Y",
+      "part_number": "DYAJMK-A900JBG0Y",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 Plus 256GB",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 25490,
+      "price_formatted": "NT$25,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMK-A900JBG0Y",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMKA900JBG0Y/000001_1759567888.jpg",
+      "specs": {
+        "model": "iPhone 16 Plus",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 25490
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ2J-A900KQNTD",
+      "part_number": "DYAJ2J-A900KQNTD",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (256G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 33945,
+      "price_formatted": "NT$33,945",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KQNTD",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KQNTD/000001_1795507553.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 33945
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ2J-A900KSCIR",
+      "part_number": "DYAJ2J-A900KSCIR",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 17 Pro (512G) 銀色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 40900,
+      "price_formatted": "NT$40,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900KSCIR",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900KSCIR/000001_1796272053.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 40900
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ2M-A900K3JLH",
+      "part_number": "DYAJ2M-A900K3JLH",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 15 Pro (128G) 藍色鈦金屬",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 18500,
+      "price_formatted": "NT$18,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2M-A900K3JLH",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2MA900K3JLH/000001_1796268496.jpg",
+      "specs": {
+        "model": "iPhone 15 Pro",
         "capacity": "128GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 16800
+          "price": 18500
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJNA-A900KJC6J",
-      "part_number": "DYAJNA-A900KJC6J",
+      "id": "pchome:DYAJML-A900JQLVQ",
+      "part_number": "DYAJML-A900JQLVQ",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 17 6.3吋 512G 鼠尾草綠",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256G) 原色鈦金屬",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 33368,
-      "price_formatted": "NT$33,368",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KJC6J",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KJC6J/000001_1791276649.jpg",
+      "price": 25500,
+      "price_formatted": "NT$25,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900JQLVQ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900JQLVQ/000001_1795507190.jpg",
       "specs": {
-        "model": "iPhone 17",
-        "capacity": "512GB",
-        "screen_size": "6.3 吋"
+        "model": "iPhone 16 Pro",
+        "capacity": "256GB"
       },
       "badge": "賣場福利品",
       "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
           "date": "2026-12-12T23:23:36+08:00",
-          "price": 33368
+          "price": 25500
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJNA-A900KB6UO",
-      "part_number": "DYAJNA-A900KB6UO",
+      "id": "pchome:DYAJML-A900KAGG8",
+      "part_number": "DYAJML-A900KAGG8",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【A++級福利品】iPhone 17 256GB 鼠尾草綠",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (256GB) 白色鈦金屬",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 26545,
+      "price_formatted": "NT$26,545",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900KAGG8",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900KAGG8/000001_1785476320.jpg",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 26545
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJ2J-A900K7AYP",
+      "part_number": "DYAJ2J-A900K7AYP",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 Pro 256GB 藏藍",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 35000,
+      "price_formatted": "NT$35,000",
+      "url": "https://24h.pchome.com.tw/prod/DYAJ2J-A900K7AYP",
+      "image": "https://cs-a.ecimg.tw/items/DYAJ2JA900K7AYP/000001_1783504992.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 35000
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNB-A900K3UXA",
+      "part_number": "DYAJNB-A900K3UXA",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone Air 256GB 太空黑",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27900,
+      "price_formatted": "NT$27,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900K3UXA",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900K3UXA/000001_1781252867.jpg",
+      "specs": {
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 27900
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNC-A900KN40P",
+      "part_number": "DYAJNC-A900KN40P",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 iPhone 17 Pro Max (256G) 銀色【S++福利品】",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 40900,
+      "price_formatted": "NT$40,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNC-A900KN40P",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNCA900KN40P/000001_1793604827.jpg",
+      "specs": {
+        "model": "iPhone 17 Pro Max",
+        "capacity": "256GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 40900
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJDP-A900KTNXB",
+      "part_number": "DYAJDP-A900KTNXB",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 iPhone 18 Pro (512GB) 冰川藍【S++福利品】",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 50490,
+      "price_formatted": "NT$50,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDP-A900KTNXB",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDPA900KTNXB/000001_1796884666.jpg",
+      "specs": {
+        "model": "iPhone 18 Pro",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-12T23:23:36+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-12T23:23:36+08:00",
+          "price": 50490
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMJ-A900KNJUQ",
+      "part_number": "DYAJMJ-A900KNJUQ",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 (128G)-白色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 20990,
+      "price_formatted": "NT$20,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900KNJUQ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900KNJUQ/000001_1796957729.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 20990
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJDS-A900BWBER",
+      "part_number": "DYAJDS-A900BWBER",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 11 (64G)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 5490,
+      "price_formatted": "NT$5,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJDS-A900BWBER",
+      "image": "https://cs-a.ecimg.tw/items/DYAJDSA900BWBER/000001_1739498235.jpg",
+      "specs": {
+        "model": "iPhone 11",
+        "capacity": "64GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 5490
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMJ-A900KNJP7",
+      "part_number": "DYAJMJ-A900KNJP7",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 16 (128G)-黑色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 20990,
+      "price_formatted": "NT$20,990",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900KNJP7",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900KNJP7/000001_1796957895.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 20990
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJMJ-A900JW0Q5",
+      "part_number": "DYAJMJ-A900JW0Q5",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【Ａ++級福利品】iPhone 16 128GB 綠",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 20800,
+      "price_formatted": "NT$20,800",
+      "url": "https://24h.pchome.com.tw/prod/DYAJMJ-A900JW0Q5",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMJA900JW0Q5/000001_1775705950.jpg",
+      "specs": {
+        "model": "iPhone 16",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 20800
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJML-A900JCQOZ",
+      "part_number": "DYAJML-A900JCQOZ",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】Apple iPhone 16 Pro (128G)",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 24345,
+      "price_formatted": "NT$24,345",
+      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900JCQOZ",
+      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900JCQOZ/000001_1794991054.jpg",
+      "specs": {
+        "model": "iPhone 16 Pro",
+        "capacity": "128GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 24345
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNA-A900K63Y7",
+      "part_number": "DYAJNA-A900K63Y7",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 512GB 黑",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 33500,
+      "price_formatted": "NT$33,500",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900K63Y7",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900K63Y7/000001_1782882879.jpg",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 33500
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNB-A900KJCBM",
+      "part_number": "DYAJNB-A900KJCBM",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone Air 512GB 淺金色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 34490,
+      "price_formatted": "NT$34,490",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KJCBM",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KJCBM/000001_1791275748.jpg",
+      "specs": {
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 34490
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNA-A900KB6UL",
+      "part_number": "DYAJNA-A900KB6UL",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone 17 256GB 黑",
       "category": "iphone",
       "category_label": "iPhone",
       "price": 26000,
       "price_formatted": "NT$26,000",
-      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KB6UO",
-      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KB6UO/000001_1786010602.jpg",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KB6UL",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KB6UL/000001_1786010634.jpg",
       "specs": {
         "model": "iPhone 17",
         "capacity": "256GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
+          "date": "2026-12-13T10:27:01+08:00",
           "price": 26000
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJML-A900KJC27",
-      "part_number": "DYAJML-A900KJC27",
+      "id": "pchome:DYAJNB-A900KKNNC",
+      "part_number": "DYAJNB-A900KKNNC",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPhone 16 Pro 1TB 沙漠色鈦金屬",
+      "title": "Apple 蘋果 【福利品】iPhone Air 512GB -太空黑",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 32490,
-      "price_formatted": "NT$32,490",
-      "url": "https://24h.pchome.com.tw/prod/DYAJML-A900KJC27",
-      "image": "https://cs-a.ecimg.tw/items/DYAJMLA900KJC27/000001_1791277743.jpg",
+      "price": 34900,
+      "price_formatted": "NT$34,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KKNNC",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KKNNC/000001_1791958652.jpg",
       "specs": {
-        "model": "iPhone 16 Pro",
-        "capacity": "1TB"
+        "capacity": "512GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 32490
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 34900
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "pchome:DYAJKO-A900K3E20",
-      "part_number": "DYAJKO-A900K3E20",
+      "id": "pchome:DYAJNB-A900KE6OL",
+      "part_number": "DYAJNB-A900KE6OL",
       "source": "pchome",
       "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPad 8 (2020) (10.2吋/WIFI/32G) 太空灰",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 5400,
-      "price_formatted": "NT$5,400",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900K3E20",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900K3E20/000001_1793347897.jpg",
-      "specs": {
-        "model": "iPad",
-        "screen_size": "10.2 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 5400
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKO-A900JETAG",
-      "part_number": "DYAJKO-A900JETAG",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad 9 10.2吋 2021-256G-LTE版 平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 9080,
-      "price_formatted": "NT$9,080",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900JETAG",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900JETAG/000001_1796455219.jpg",
-      "specs": {
-        "model": "iPad",
-        "capacity": "256GB",
-        "screen_size": "10.2 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 9080
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKP-A900KJGZW",
-      "part_number": "DYAJKP-A900KJGZW",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPad Air M3 (2025) (13吋/5G/512G) 藍色",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 31100,
-      "price_formatted": "NT$31,100",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKP-A900KJGZW",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKPA900KJGZW/000001_1791277225.jpg",
-      "specs": {
-        "model": "iPad Air",
-        "capacity": "512GB",
-        "screen_size": "13 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 31100
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKS-A900KT8FS",
-      "part_number": "DYAJKS-A900KT8FS",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad Pro M4 13吋 WiFi 256GB 美版 隨機顏色",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 32900,
-      "price_formatted": "NT$32,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKS-A900KT8FS",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKSA900KT8FS/000001_1796717847.jpg",
-      "specs": {
-        "model": "iPad Pro",
-        "capacity": "256GB",
-        "screen_size": "13 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 32900
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKS-A900K8UHH",
-      "part_number": "DYAJKS-A900K8UHH",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad Pro 12.9吋 5th 128G 5G/LTE｜一年保固",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 23500,
-      "price_formatted": "NT$23,500",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKS-A900K8UHH",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKSA900K8UHH/000001_1784715261.jpg",
-      "specs": {
-        "model": "iPad Pro",
-        "capacity": "128GB",
-        "screen_size": "12.9 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 23500
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKS-A900KINN0",
-      "part_number": "DYAJKS-A900KINN0",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad Pro 12.9吋 2017-256G-LTE版 平板電腦-金色(贈超值配件禮)",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 8200,
-      "price_formatted": "NT$8,200",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKS-A900KINN0",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKSA900KINN0/000001_1796804757.jpg",
-      "specs": {
-        "model": "iPad Pro",
-        "capacity": "256GB",
-        "screen_size": "12.9 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 8200
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKO-A900KOFVU",
-      "part_number": "DYAJKO-A900KOFVU",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad 9 10.2吋 2021-256G-LTE版 平板電腦-太空灰(贈超值配件禮)",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 8080,
-      "price_formatted": "NT$8,080",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KOFVU",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KOFVU/000001_1796893116.jpg",
-      "specs": {
-        "model": "iPad",
-        "capacity": "256GB",
-        "screen_size": "10.2 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 8080
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKO-A900KHKBA",
-      "part_number": "DYAJKO-A900KHKBA",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPad 9(2021) (10.2吋/LTE/64G) 太空灰",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 7500,
-      "price_formatted": "NT$7,500",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KHKBA",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KHKBA/000001_1790135193.jpg",
-      "specs": {
-        "model": "iPad",
-        "capacity": "64GB",
-        "screen_size": "10.2 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 7500
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKO-A900KQMI3",
-      "part_number": "DYAJKO-A900KQMI3",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】Apple iPad 8 (2020) (10.2吋/WIFI/32G) L3 太空灰",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 4900,
-      "price_formatted": "NT$4,900",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900KQMI3",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900KQMI3/000001_1795493726.jpg",
-      "specs": {
-        "model": "iPad",
-        "screen_size": "10.2 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 4900
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAJKO-A900J1D0K",
-      "part_number": "DYAJKO-A900J1D0K",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad 9 10.2吋 2021-256G-LTE版 平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 9380,
-      "price_formatted": "NT$9,380",
-      "url": "https://24h.pchome.com.tw/prod/DYAJKO-A900J1D0K",
-      "image": "https://cs-a.ecimg.tw/items/DYAJKOA900J1D0K/000001_1796454085.jpg",
-      "specs": {
-        "model": "iPad",
-        "capacity": "256GB",
-        "screen_size": "10.2 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 9380
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "pchome:DYAX1H-A900HJZCI",
-      "part_number": "DYAX1H-A900HJZCI",
-      "source": "pchome",
-      "source_label": "PChome 24h",
-      "title": "Apple 蘋果 【福利品】iPad Air3 10.5吋 2019-256G-LTE版 平板電腦",
-      "category": "ipad",
-      "category_label": "iPad",
-      "price": 8580,
-      "price_formatted": "NT$8,580",
-      "url": "https://24h.pchome.com.tw/prod/DYAX1H-A900HJZCI",
-      "image": "https://cs-a.ecimg.tw/items/DYAX1HA900HJZCI/000001_1796374784.jpg",
-      "specs": {
-        "model": "iPad Air",
-        "capacity": "256GB",
-        "screen_size": "10.5 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:23:36+08:00",
-          "price": 8580
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "friday:Q100700145",
-      "part_number": "Q100700145",
-      "source": "friday",
-      "source_label": "friDay 購物",
-      "title": "Apple Watch Series 11 GPS 46mm S11 鋁金屬+太空灰黑運動錶帶M/L 贈充電座 福利品",
-      "category": "watch",
-      "category_label": "Apple Watch",
-      "price": 8990,
-      "price_formatted": "NT$8,990",
-      "url": "https://shopping.friday.tw/ec2/product?pid=100700145",
-      "image": "https://pic.shopping.friday.tw/images/product/3356/100700145/261210155724/100700145_0.webp",
-      "specs": {
-        "model": "Apple Watch Series 11"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:33:52+08:00",
-          "price": 8990
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "friday:Q52983847",
-      "part_number": "Q52983847",
-      "source": "friday",
-      "source_label": "friDay 購物",
-      "title": "【A+級福利品】Apple iPhone 16 PRO 256G 贈玻璃貼+保護套(近新/電健80以上)",
+      "title": "Apple 蘋果 【S級福利品】iPhone Air 512GB 淺金",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 25990,
-      "price_formatted": "NT$25,990",
-      "url": "https://shopping.friday.tw/ec2/product?pid=52983847",
-      "image": "https://pic.shopping.friday.tw/images/product/345/10371573/190735/10371573_0.webp",
+      "price": 46900,
+      "price_formatted": "NT$46,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KE6OL",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KE6OL/000001_1791276423.jpg",
       "specs": {
-        "model": "iPhone 16 PRO",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 46900
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNA-A900KKWK4",
+      "part_number": "DYAJNA-A900KKWK4",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【福利品】iPhone 17 (512G) 隨機顏色",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 31200,
+      "price_formatted": "NT$31,200",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNA-A900KKWK4",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNAA900KKWK4/000001_1792068663.jpg",
+      "specs": {
+        "model": "iPhone 17",
+        "capacity": "512GB"
+      },
+      "badge": "賣場福利品",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
+      "is_new": false,
+      "price_history": [
+        {
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 31200
+        }
+      ],
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
+    },
+    {
+      "id": "pchome:DYAJNB-A900K3UYO",
+      "part_number": "DYAJNB-A900K3UYO",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【A++級福利品】iPhone Air 256GB 淺金",
+      "category": "iphone",
+      "category_label": "iPhone",
+      "price": 27900,
+      "price_formatted": "NT$27,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900K3UYO",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900K3UYO/000001_1781252974.jpg",
+      "specs": {
         "capacity": "256GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 25990
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 27900
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     },
     {
-      "id": "friday:Q85930641",
-      "part_number": "Q85930641",
-      "source": "friday",
-      "source_label": "friDay 購物",
-      "title": "【B+級福利品】Apple iPhone 16 PRO MAX 256G 贈玻璃貼+保護套(9成新/電健80以上/副廠OLED高刷液晶)",
+      "id": "pchome:DYAJNB-A900KE6NX",
+      "part_number": "DYAJNB-A900KE6NX",
+      "source": "pchome",
+      "source_label": "PChome 24h",
+      "title": "Apple 蘋果 【S級福利品】iPhone Air 512GB 天藍",
       "category": "iphone",
       "category_label": "iPhone",
-      "price": 26990,
-      "price_formatted": "NT$26,990",
-      "url": "https://shopping.friday.tw/ec2/product?pid=85930641",
-      "image": "https://pic.shopping.friday.tw/images/product/449/13498129/261201185608/13498129_0.webp",
+      "price": 46900,
+      "price_formatted": "NT$46,900",
+      "url": "https://24h.pchome.com.tw/prod/DYAJNB-A900KE6NX",
+      "image": "https://cs-a.ecimg.tw/items/DYAJNBA900KE6NX/000001_1791276463.jpg",
       "specs": {
-        "model": "iPhone 16 PRO MAX",
-        "capacity": "256GB"
+        "capacity": "512GB"
       },
       "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:59:15+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
+      "first_seen": "2026-12-13T10:27:01+08:00",
+      "last_seen": "2026-12-13T10:30:00+08:00",
       "is_new": false,
       "price_history": [
         {
-          "date": "2026-12-12T23:59:15+08:00",
-          "price": 26990
+          "date": "2026-12-13T10:27:01+08:00",
+          "price": 46900
         }
       ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "friday:Q88775089",
-      "part_number": "Q88775089",
-      "source": "friday",
-      "source_label": "friDay 購物",
-      "title": "【A+級福利品】Apple iPhone 17 PRO MAX 256G 贈玻璃貼+保護套(近新/電健90以上)",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 36990,
-      "price_formatted": "NT$36,990",
-      "url": "https://shopping.friday.tw/ec2/product?pid=88775089",
-      "image": "https://pic.shopping.friday.tw/images/product/455/13650534/261118132230/13650534_0.webp",
-      "specs": {
-        "model": "iPhone 17 PRO MAX",
-        "capacity": "256GB"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:33:52+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:33:52+08:00",
-          "price": 36990
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "friday:Q90570322",
-      "part_number": "Q90570322",
-      "source": "friday",
-      "source_label": "friDay 購物",
-      "title": "【福利品】APPLE iPhone 16 Pro Max 256G 6.9吋 原廠盒裝 智慧型手機 台灣公司貨",
-      "category": "iphone",
-      "category_label": "iPhone",
-      "price": 27580,
-      "price_formatted": "NT$27,580",
-      "url": "https://shopping.friday.tw/ec2/product?pid=90570322",
-      "image": "https://pic.shopping.friday.tw/images/product/458/13753004/261211160202/13753004_5.webp",
-      "specs": {
-        "model": "iPhone 16 Pro Max",
-        "capacity": "256GB",
-        "screen_size": "6.9 吋"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:33:52+08:00",
-          "price": 27580
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
-    },
-    {
-      "id": "friday:Q96912503",
-      "part_number": "Q96912503",
-      "source": "friday",
-      "source_label": "friDay 購物",
-      "title": "Apple Watch Series 11 GPS 46mm S11 鋁金屬+太空灰黑運動錶帶M/L 贈充電座 福利品",
-      "category": "watch",
-      "category_label": "Apple Watch",
-      "price": 8970,
-      "price_formatted": "NT$8,970",
-      "url": "https://shopping.friday.tw/ec2/product?pid=96912503",
-      "image": "https://pic.shopping.friday.tw/images/product/471/14131065/261113152329/14131065_0.webp",
-      "specs": {
-        "model": "Apple Watch Series 11"
-      },
-      "badge": "賣場福利品",
-      "first_seen": "2026-12-12T23:23:36+08:00",
-      "last_seen": "2026-12-12T23:59:15+08:00",
-      "is_new": false,
-      "price_history": [
-        {
-          "date": "2026-12-12T23:33:52+08:00",
-          "price": 8970
-        }
-      ],
-      "sold_out_at": "2026-12-13T10:27:01+08:00"
+      "sold_out_at": "2026-12-13T12:07:00+08:00"
     }
   ],
   "history": [
