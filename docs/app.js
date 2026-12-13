@@ -148,13 +148,11 @@
     const minPrice = items.length
       ? Math.min(...items.map((i) => i.price).filter((p) => p > 0))
       : 0;
-    const soldOutCount = (data.recently_sold_out || []).length;
 
     els.updatedAt.textContent = `更新：${formatTaipeiTime(data.updated_at)}`;
     els.statTotal.textContent = items.length.toLocaleString();
     els.statNew.textContent = newCount.toLocaleString();
     els.statMinPrice.textContent = minPrice ? `NT$${minPrice.toLocaleString()}` : "-";
-    els.statSoldOut.textContent = soldOutCount.toLocaleString();
   }
 
   function renderSources(data) {
@@ -486,29 +484,6 @@
     }
   }
 
-  function renderSoldOut(data) {
-    const list = data.recently_sold_out || [];
-    if (!list.length) {
-      els.soldOutSection.hidden = true;
-      return;
-    }
-    els.soldOutSection.hidden = false;
-    els.soldOutList.innerHTML = list
-      .slice(0, 12)
-      .map(
-        (item) => `
-        <div class="soldout-item">
-          <div>
-            <p class="soldout-title">${escapeHtml(item.title)}</p>
-            <div class="soldout-meta">${escapeHtml(item.source_label || "")} · ${escapeHtml(item.part_number)} · 下架時間 ${formatTaipeiTime(item.sold_out_at)}</div>
-          </div>
-          <span class="soldout-price">${escapeHtml(item.price_formatted)}</span>
-        </div>
-      `
-      )
-      .join("");
-  }
-
   function resetAllFilters() {
     state.source = "all";
     state.category = "all";
@@ -605,7 +580,6 @@
       renderBudgetTabs();
       populateSubFilters();
       renderProducts();
-      renderSoldOut(state.data);
     } catch (err) {
       els.updatedAt.textContent = "資料載入失敗";
       els.resultCount.textContent = "載入失敗";
